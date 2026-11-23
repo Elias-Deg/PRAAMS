@@ -1,0 +1,45 @@
+Skip to main content
+PRAAMS Clinic
+
+4
+
+Registered patients
+
+Dashboard
+Patients
+Appointments
+New patient
+Log out
+4
+registered patients
+
+PRAAMS TEST RECEPTIONIST
+
+Receptionist
+
+PT
+← Back to patients
+Register new patient
+
+Registering as PRAAMS TEST RECEPTIONIST. If the name matches an existing record with the same phone or date of birth, the system will flag possible duplicates after saving — it never blocks registration (FR-07).
+
+Full name
+
+Enter the full name (at least 3 characters).
+
+Date of birth
+
+Enter the date of birth.
+
+Gender
+Choose…
+Female
+Male
+Other
+
+Choose a gender.
+
+Phone (optional)
+Address (optional)
+Emergency contact (optional)
+Register patient

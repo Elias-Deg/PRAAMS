@@ -1,0 +1,11 @@
+COMMAND: C:\Users\imkin\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin\node.exe "C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js" run lint -- --no-cache
+START: 2026-11-02T20:56:10.276091+03:00
+END: 2026-11-02T20:57:54.570342+03:00
+EXIT: 0
+STDOUT
+
+> praams@0.1.0 lint
+> eslint --no-cache
+
+
+STDERR

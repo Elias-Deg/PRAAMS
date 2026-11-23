@@ -1,0 +1,7 @@
+{
+  "playwright": "1.62.1",
+  "chromium": "C:\\Users\\imkin\\AppData\\Local\\Packages\\sandbox.{e28e3069-fca2-4170-82af-6125c4b3a37a}\\AC\\ms-playwright\\chromium-1234\\chrome-win64\\chrome.exe",
+  "chromiumInstalled": false,
+  "edgeInstalled": true,
+  "timestamp": "2026-11-02T18:06:33.898Z"
+}

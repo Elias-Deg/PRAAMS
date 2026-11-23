@@ -1,0 +1,37 @@
+Skip to main content
+PRAAMS Clinic
+
+6
+
+Registered patients
+
+Dashboard
+Patients
+Appointments
+New patient
+Log out
+6
+registered patients
+
+PRAAMS TEST RECEPTIONIST
+
+Receptionist
+
+PT
+← Back to patient record
+Edit demographics
+
+P-0236
+Updates are logged to the audit trail (UC-05).
+
+Full name
+Date of birth
+Gender
+Choose…
+Female
+Male
+Other
+Phone (optional)
+Address (optional)
+Emergency contact (optional)
+Save changes

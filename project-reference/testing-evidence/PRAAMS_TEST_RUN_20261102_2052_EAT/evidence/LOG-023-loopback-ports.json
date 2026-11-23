@@ -1,0 +1,42 @@
+{
+  "timestamp_utc": "2026-11-02T18:31:56.204Z",
+  "project_id": "praams-test-20261102-2052",
+  "ports": [
+    {
+      "name": "/supabase_db_praams-test-20261102-2052",
+      "ports": {
+        "5432/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "55422"
+          }
+        ]
+      }
+    },
+    {
+      "name": "/supabase_kong_praams-test-20261102-2052",
+      "ports": {
+        "8000/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "55421"
+          }
+        ]
+      }
+    },
+    {
+      "name": "/supabase_auth_praams-test-20261102-2052",
+      "ports": {
+        "9999/tcp": null
+      }
+    },
+    {
+      "name": "/supabase_rest_praams-test-20261102-2052",
+      "ports": {
+        "3000/tcp": null
+      }
+    }
+  ],
+  "database_volume_preserved": true,
+  "only_new_test_containers_recreated": true
+}

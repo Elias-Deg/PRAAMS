@@ -1,6 +1,8 @@
 import { NextResponse, type NextRequest } from "next/server";
 
 import { getCurrentProfile } from "@/lib/auth/session";
+import { can } from "@/lib/permissions/data";
+import { writeAuditLog } from "@/lib/audit";
 import { buildReport, isReportType, toCsv } from "@/lib/reports/data";
 
 /**
@@ -12,8 +14,9 @@ export async function GET(request: NextRequest): Promise<NextResponse> {
   if (!profile || profile.status !== "active") {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
-  if (profile.role !== "administrator") {
-    return NextResponse.json({ error: "Forbidden" }, { status: 403 });
+  if (!await can(profile.role, "reports.generate")) {
+    await writeAuditLog(profile.id, "ACCESS_DENIED reports.export", "authorization", null);
+    return NextResponse.json({ error: "Access denied: insufficient permissions." }, { status: 403 });
   }
 
   const sp = request.nextUrl.searchParams;

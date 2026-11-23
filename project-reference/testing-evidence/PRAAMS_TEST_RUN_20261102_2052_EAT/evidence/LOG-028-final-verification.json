@@ -1,0 +1,163 @@
+{
+  "timestamp_utc": "2026-11-02T19:09:38.851Z",
+  "counts": {
+    "patients": 306,
+    "medical_records": 3,
+    "appointments": 305,
+    "profiles": 5,
+    "audit_logs": 10,
+    "auth_users": 5
+  },
+  "synthetic_identity_checks": {
+    "patients": {
+      "rows_checked": 306,
+      "all_have_test_prefix": true
+    },
+    "medical_records": {
+      "rows_checked": 3,
+      "all_have_test_prefix": true
+    },
+    "appointments": {
+      "rows_checked": 305,
+      "all_have_test_prefix": true
+    },
+    "profiles": {
+      "rows_checked": 5,
+      "all_have_test_prefix": true
+    }
+  },
+  "role_scoped_audit": [
+    {
+      "id": "bd4d45fa-5bb0-4145-8a4f-e15d2c3228d5",
+      "action": "CREATE_STAFF",
+      "user_id": "0504dc7a-142f-4865-8bfa-79a95185f4c5",
+      "target_entity": "profiles",
+      "target_id": "4fba8597-9efe-440f-98be-c2d5a4c6afa0",
+      "timestamp": "2026-11-02T18:39:21.714789+00:00"
+    },
+    {
+      "id": "121e3fb8-8488-4af7-9b89-81c388e22206",
+      "action": "UPDATE_ROLE_PERMISSION role=receptionist permission=patients.create enabled=false",
+      "user_id": "0504dc7a-142f-4865-8bfa-79a95185f4c5",
+      "target_entity": "role_permissions",
+      "target_id": null,
+      "timestamp": "2026-11-02T18:39:34.429854+00:00"
+    },
+    {
+      "id": "1978f87b-e8df-4b41-a4ea-816709cd139f",
+      "action": "UPDATE_ROLE_PERMISSION role=receptionist permission=patients.create enabled=true",
+      "user_id": "0504dc7a-142f-4865-8bfa-79a95185f4c5",
+      "target_entity": "role_permissions",
+      "target_id": null,
+      "timestamp": "2026-11-02T18:39:51.734535+00:00"
+    },
+    {
+      "id": "2986b84a-ea33-4e67-a46d-3b4c7a535494",
+      "action": "INSERT_PATIENT",
+      "user_id": "6be70410-fb58-4c57-b4f4-1f7b27822dde",
+      "target_entity": "patients",
+      "target_id": "03bef45a-bfa1-48bb-9159-2753488a33c2",
+      "timestamp": "2026-11-02T18:39:59.789573+00:00"
+    },
+    {
+      "id": "b746fffc-5db2-4c36-87ef-42ab0cdcda1f",
+      "action": "INSERT_PATIENT",
+      "user_id": "6be70410-fb58-4c57-b4f4-1f7b27822dde",
+      "target_entity": "patients",
+      "target_id": "8e3c5789-ff93-4f4b-9287-533a27260a11",
+      "timestamp": "2026-11-02T18:40:02.815567+00:00"
+    },
+    {
+      "id": "d8d7f0a8-9d4f-461b-9169-8fe18bbe2f0f",
+      "action": "UPDATE_PATIENT",
+      "user_id": "6be70410-fb58-4c57-b4f4-1f7b27822dde",
+      "target_entity": "patients",
+      "target_id": "03bef45a-bfa1-48bb-9159-2753488a33c2",
+      "timestamp": "2026-11-02T18:40:08.461527+00:00"
+    },
+    {
+      "id": "0171b49f-5932-4bfc-a7fd-314c11b72045",
+      "action": "INSERT_MEDICAL_RECORD",
+      "user_id": "3f47fe6a-5ca8-4175-ad91-2b3f131b99ab",
+      "target_entity": "medical_records",
+      "target_id": "e9397ab2-debe-4070-9d7c-b2f3d919326d",
+      "timestamp": "2026-11-02T18:40:25.148497+00:00"
+    },
+    {
+      "id": "d5dc40e4-d5eb-40f3-becf-cc9809ab338c",
+      "action": "INSERT_APPOINTMENT",
+      "user_id": "6be70410-fb58-4c57-b4f4-1f7b27822dde",
+      "target_entity": "appointments",
+      "target_id": "a3ea22f2-8089-41b1-b9f5-3c8ebd95f25d",
+      "timestamp": "2026-11-02T18:40:37.38756+00:00"
+    },
+    {
+      "id": "89a2a80c-3690-4275-aa4c-94ec075e31d2",
+      "action": "RESCHEDULE_APPOINTMENT",
+      "user_id": "6be70410-fb58-4c57-b4f4-1f7b27822dde",
+      "target_entity": "appointments",
+      "target_id": "a3ea22f2-8089-41b1-b9f5-3c8ebd95f25d",
+      "timestamp": "2026-11-02T18:40:52.392372+00:00"
+    },
+    {
+      "id": "c3b27c22-cfe8-4e4e-a6c9-02cd0abc6a21",
+      "action": "CANCEL_APPOINTMENT",
+      "user_id": "6be70410-fb58-4c57-b4f4-1f7b27822dde",
+      "target_entity": "appointments",
+      "target_id": "c7ac13ee-7365-42ec-9ac7-f425c2094597",
+      "timestamp": "2026-11-02T18:46:23.865698+00:00"
+    }
+  ],
+  "original_file_verification": {
+    "files_checked": 109,
+    "changed_or_missing": []
+  },
+  "secrets_excluded_from_package": true,
+  "audit_read_status": 200,
+  "accounts": [
+    {
+      "id": "d4649a44-4af8-4b8d-a32d-b1fca14b0dd0",
+      "email": "praams-test-2052-untrusted-signup@example.invalid",
+      "synthetic_email": true
+    },
+    {
+      "id": "4fba8597-9efe-440f-98be-c2d5a4c6afa0",
+      "email": "praams-test-2052-extra@example.invalid",
+      "synthetic_email": true
+    },
+    {
+      "id": "3f47fe6a-5ca8-4175-ad91-2b3f131b99ab",
+      "email": "praams-test-20261102-2052-healthcare_professional@example.invalid",
+      "synthetic_email": true
+    },
+    {
+      "id": "6be70410-fb58-4c57-b4f4-1f7b27822dde",
+      "email": "praams-test-20261102-2052-receptionist@example.invalid",
+      "synthetic_email": true
+    },
+    {
+      "id": "0504dc7a-142f-4865-8bfa-79a95185f4c5",
+      "email": "praams-test-20261102-2052-admin@example.invalid",
+      "synthetic_email": true
+    }
+  ],
+  "cleanup_verification": {
+    "receptionist_patient_creation_grant_restored": true,
+    "test_records_retained_for_review": true,
+    "cloud_cleanup_performed": false
+  },
+  "original_environment_file_unchanged": true,
+  "container_ports": {
+    "5432/tcp": [
+      {
+        "HostIp": "127.0.0.1",
+        "HostPort": "55422"
+      }
+    ]
+  },
+  "report_download": {
+    "sha256": "e2dee612581bd667229870995a5cb926f13e9a13628b08d9bf68aa9d9c063d81",
+    "bytes": 30988
+  },
+  "git_status": "?? Chapter_2_redrawn/\n?? Chapter_3/\n?? PRAAMS_CODEBASE_HANDOVER.md\n?? PRAAMS_Figures.zip\n?? PRAAMS_IMPLEMENTATION_SOURCE_PACK.md\n?? project-reference/\n?? testing-evidence/\n"
+}

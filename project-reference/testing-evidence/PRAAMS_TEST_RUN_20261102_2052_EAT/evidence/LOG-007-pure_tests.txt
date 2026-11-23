@@ -1,0 +1,313 @@
+COMMAND: C:\Users\imkin\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin\node.exe --test --test-reporter=tap "C:\Users\imkin\Documents\ChatGPT\PRAAMS — Senior Project\testing-evidence\PRAAMS_TEST_RUN_20261102_2052_EAT\evidence\pure-tests.cjs"
+START: 2026-11-02T20:59:09.497807+03:00
+END: 2026-11-02T20:59:17.272116+03:00
+EXIT: 1
+STDOUT
+TAP version 13
+# Subtest: weekday produces sixteen slots
+ok 1 - weekday produces sixteen slots
+  ---
+  duration_ms: 9.4432
+  type: 'test'
+  ...
+# Subtest: Sunday produces no slots
+ok 2 - Sunday produces no slots
+  ---
+  duration_ms: 0.6638
+  type: 'test'
+  ...
+# Subtest: first start is 09:00 EAT
+ok 3 - first start is 09:00 EAT
+  ---
+  duration_ms: 0.6865
+  type: 'test'
+  ...
+# Subtest: last start is 16:30 EAT
+ok 4 - last start is 16:30 EAT
+  ---
+  duration_ms: 1.0649
+  type: 'test'
+  ...
+# Subtest: slot starts are thirty minutes apart
+ok 5 - slot starts are thirty minutes apart
+  ---
+  duration_ms: 1.7585
+  type: 'test'
+  ...
+# Subtest: EAT date key crosses UTC midnight
+ok 6 - EAT date key crosses UTC midnight
+  ---
+  duration_ms: 0.3772
+  type: 'test'
+  ...
+# Subtest: valid generated booking passes schema
+ok 7 - valid generated booking passes schema
+  ---
+  duration_ms: 6.4713
+  type: 'test'
+  ...
+# Subtest: invalid UUID rejected
+ok 8 - invalid UUID rejected
+  ---
+  duration_ms: 3.5788
+  type: 'test'
+  ...
+# Subtest: invalid timestamp rejected
+ok 9 - invalid timestamp rejected
+  ---
+  duration_ms: 1.8563
+  type: 'test'
+  ...
+# Subtest: write schema rejects Sunday off-hours unaligned start
+not ok 10 - write schema rejects Sunday off-hours unaligned start
+  ---
+  duration_ms: 4.8791
+  type: 'test'
+  location: 'C:\\Users\\imkin\\Documents\\ChatGPT\\PRAAMS — Senior Project\\testing-evidence\\PRAAMS_TEST_RUN_20261102_2052_EAT\\evidence\\pure-tests.cjs:51:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    write schema rejects Sunday off-hours unaligned start
+    
+    true !== false
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: false
+  actual: true
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (C:\Users\imkin\Documents\ChatGPT\PRAAMS — Senior Project\testing-evidence\PRAAMS_TEST_RUN_20261102_2052_EAT\evidence\pure-tests.cjs:56:12)
+    async Test.run (node:internal/test_runner/test:1409:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:974:7)
+  ...
+# Subtest: write schema rejects timestamp thirty seconds in past
+not ok 11 - write schema rejects timestamp thirty seconds in past
+  ---
+  duration_ms: 1.3338
+  type: 'test'
+  location: 'C:\\Users\\imkin\\Documents\\ChatGPT\\PRAAMS — Senior Project\\testing-evidence\\PRAAMS_TEST_RUN_20261102_2052_EAT\\evidence\\pure-tests.cjs:51:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    write schema rejects timestamp thirty seconds in past
+    
+    true !== false
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: false
+  actual: true
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (C:\Users\imkin\Documents\ChatGPT\PRAAMS — Senior Project\testing-evidence\PRAAMS_TEST_RUN_20261102_2052_EAT\evidence\pure-tests.cjs:56:12)
+    async Test.run (node:internal/test_runner/test:1409:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:974:7)
+  ...
+# Subtest: valid report range accepted
+ok 12 - valid report range accepted
+  ---
+  duration_ms: 0.4581
+  type: 'test'
+  ...
+# Subtest: reversed report range rejected
+ok 13 - reversed report range rejected
+  ---
+  duration_ms: 0.6831
+  type: 'test'
+  ...
+# Subtest: impossible calendar range rejected
+not ok 14 - impossible calendar range rejected
+  ---
+  duration_ms: 0.5427
+  type: 'test'
+  location: 'C:\\Users\\imkin\\Documents\\ChatGPT\\PRAAMS — Senior Project\\testing-evidence\\PRAAMS_TEST_RUN_20261102_2052_EAT\\evidence\\pure-tests.cjs:51:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    impossible calendar range rejected
+    
+    true !== false
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: false
+  actual: true
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (C:\Users\imkin\Documents\ChatGPT\PRAAMS — Senior Project\testing-evidence\PRAAMS_TEST_RUN_20261102_2052_EAT\evidence\pure-tests.cjs:56:12)
+    async Test.run (node:internal/test_runner/test:1409:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:974:7)
+  ...
+# Subtest: CSV quotes comma-containing cells
+ok 15 - CSV quotes comma-containing cells
+  ---
+  duration_ms: 0.6912
+  type: 'test'
+  ...
+# Subtest: CSV doubles embedded quotes
+ok 16 - CSV doubles embedded quotes
+  ---
+  duration_ms: 0.9148
+  type: 'test'
+  ...
+# Subtest: CSV quotes line-feed cells
+ok 17 - CSV quotes line-feed cells
+  ---
+  duration_ms: 0.9122
+  type: 'test'
+  ...
+# Subtest: CSV protects formula-leading cell
+not ok 18 - CSV protects formula-leading cell
+  ---
+  duration_ms: 1.1095
+  type: 'test'
+  location: 'C:\\Users\\imkin\\Documents\\ChatGPT\\PRAAMS — Senior Project\\testing-evidence\\PRAAMS_TEST_RUN_20261102_2052_EAT\\evidence\\pure-tests.cjs:51:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    CSV protects formula-leading cell
+    
+    false !== true
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (C:\Users\imkin\Documents\ChatGPT\PRAAMS — Senior Project\testing-evidence\PRAAMS_TEST_RUN_20261102_2052_EAT\evidence\pure-tests.cjs:56:12)
+    async Test.run (node:internal/test_runner/test:1409:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:974:7)
+  ...
+# Subtest: CSV quotes carriage-return-only cells
+not ok 19 - CSV quotes carriage-return-only cells
+  ---
+  duration_ms: 0.6488
+  type: 'test'
+  location: 'C:\\Users\\imkin\\Documents\\ChatGPT\\PRAAMS — Senior Project\\testing-evidence\\PRAAMS_TEST_RUN_20261102_2052_EAT\\evidence\\pure-tests.cjs:51:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    CSV quotes carriage-return-only cells
+    
+    false !== true
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (C:\Users\imkin\Documents\ChatGPT\PRAAMS — Senior Project\testing-evidence\PRAAMS_TEST_RUN_20261102_2052_EAT\evidence\pure-tests.cjs:56:12)
+    async Test.run (node:internal/test_runner/test:1409:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:974:7)
+  ...
+# Subtest: valid required demographics accepted
+ok 20 - valid required demographics accepted
+  ---
+  duration_ms: 2.2645
+  type: 'test'
+  ...
+# Subtest: future DOB rejected
+ok 21 - future DOB rejected
+  ---
+  duration_ms: 1.0667
+  type: 'test'
+  ...
+# Subtest: invalid gender rejected
+ok 22 - invalid gender rejected
+  ---
+  duration_ms: 1.0681
+  type: 'test'
+  ...
+# Subtest: punctuation-only phone rejected
+not ok 23 - punctuation-only phone rejected
+  ---
+  duration_ms: 0.9078
+  type: 'test'
+  location: 'C:\\Users\\imkin\\Documents\\ChatGPT\\PRAAMS — Senior Project\\testing-evidence\\PRAAMS_TEST_RUN_20261102_2052_EAT\\evidence\\pure-tests.cjs:51:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    punctuation-only phone rejected
+    
+    true !== false
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: false
+  actual: true
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (C:\Users\imkin\Documents\ChatGPT\PRAAMS — Senior Project\testing-evidence\PRAAMS_TEST_RUN_20261102_2052_EAT\evidence\pure-tests.cjs:56:12)
+    async Test.run (node:internal/test_runner/test:1409:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:974:7)
+  ...
+# Subtest: short diagnosis rejected
+ok 24 - short diagnosis rejected
+  ---
+  duration_ms: 1.8601
+  type: 'test'
+  ...
+# Subtest: oversized notes rejected
+ok 25 - oversized notes rejected
+  ---
+  duration_ms: 1.2853
+  type: 'test'
+  ...
+# Subtest: trimmed password still satisfies minimum
+not ok 26 - trimmed password still satisfies minimum
+  ---
+  duration_ms: 2.9201
+  type: 'test'
+  location: 'C:\\Users\\imkin\\Documents\\ChatGPT\\PRAAMS — Senior Project\\testing-evidence\\PRAAMS_TEST_RUN_20261102_2052_EAT\\evidence\\pure-tests.cjs:51:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    trimmed password still satisfies minimum
+    
+    true !== false
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: false
+  actual: true
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (C:\Users\imkin\Documents\ChatGPT\PRAAMS — Senior Project\testing-evidence\PRAAMS_TEST_RUN_20261102_2052_EAT\evidence\pure-tests.cjs:56:12)
+    async Test.run (node:internal/test_runner/test:1409:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:974:7)
+  ...
+# Subtest: duplicate decision pauses before insert for review
+not ok 27 - duplicate decision pauses before insert for review
+  ---
+  duration_ms: 137.3176
+  type: 'test'
+  location: 'C:\\Users\\imkin\\Documents\\ChatGPT\\PRAAMS — Senior Project\\testing-evidence\\PRAAMS_TEST_RUN_20261102_2052_EAT\\evidence\\pure-tests.cjs:51:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    duplicate decision pauses before insert for review
+    
+    true !== false
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: false
+  actual: true
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (C:\Users\imkin\Documents\ChatGPT\PRAAMS — Senior Project\testing-evidence\PRAAMS_TEST_RUN_20261102_2052_EAT\evidence\pure-tests.cjs:56:12)
+    async Test.run (node:internal/test_runner/test:1409:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:974:7)
+  ...
+# Subtest: duplicate scan precedes insertion and audit follows insert
+ok 28 - duplicate scan precedes insertion and audit follows insert
+  ---
+  duration_ms: 0.3328
+  type: 'test'
+  ...
+1..28
+# tests 28
+# suites 0
+# pass 20
+# fail 8
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 7405.4432
+
+STDERR

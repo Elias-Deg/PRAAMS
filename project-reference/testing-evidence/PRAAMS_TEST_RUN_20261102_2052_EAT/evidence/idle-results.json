@@ -1,0 +1,44 @@
+{
+  "log": "LOG-021",
+  "method": "Real elapsed time; untouched browser tab; no clock/cookie simulation",
+  "results": [
+    {
+      "tc": "TC-15",
+      "number": "1",
+      "start_utc": "2026-11-02T18:39:21.578Z",
+      "end_utc": "2026-11-02T19:09:26.585Z",
+      "status": "FAIL",
+      "actual": "Left a real logged-in tab untouched for 1805007 ms (over 30 minutes); automatic URL afterward: http://127.0.0.1:3300/dashboard.",
+      "environment": "ENV-02",
+      "log": "LOG-021",
+      "method": "Real elapsed time; untouched browser tab; no clock/cookie simulation",
+      "evidence": [
+        "evidence/TC-15-after-idle.png",
+        "evidence/TC-15-after-idle.txt"
+      ],
+      "defect": "DEF-011"
+    },
+    {
+      "tc": "TC-15",
+      "number": "2",
+      "start_utc": "2026-11-02T19:09:26.795Z",
+      "end_utc": "2026-11-02T19:09:27.779Z",
+      "status": "PASS",
+      "actual": "Requested protected patient record after real inactivity; final URL http://127.0.0.1:3300/login?reason=idle.",
+      "environment": "ENV-02",
+      "log": "LOG-021",
+      "method": "Real elapsed time; untouched browser tab; no clock/cookie simulation",
+      "evidence": [
+        "evidence/TC-15-after-request.png",
+        "evidence/TC-15-after-request.txt"
+      ]
+    }
+  ],
+  "start_utc": "2026-11-02T18:39:21.578Z",
+  "threshold_ms": 1800000,
+  "last_activity_epoch_ms": 1793644759849,
+  "before_url": "http://127.0.0.1:3300/dashboard",
+  "target_observation_utc": "2026-11-02T19:09:26.578Z",
+  "elapsed_real_ms": 1805007,
+  "after_idle_url": "http://127.0.0.1:3300/dashboard"
+}

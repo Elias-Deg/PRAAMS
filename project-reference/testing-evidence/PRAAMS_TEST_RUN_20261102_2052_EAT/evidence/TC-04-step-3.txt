@@ -1,0 +1,76 @@
+Skip to main content
+PRAAMS Clinic
+
+3
+
+Registered patients
+
+Dashboard
+Patients
+Appointments
+New patient
+Log out
+Dashboard
+3
+registered patients
+
+PRAAMS TEST RECEPTIONIST
+
+Receptionist
+
+PT
+
+APPOINTMENTS TODAY
+
+0
+
+BOOKED · NEXT 7 DAYS
+
+0
+
+NEW REGISTRATIONS · 7 DAYS
+
+3
+
+PATIENTS ON FILE
+
+3
+
+Today's schedule
+
+No appointments booked for today yet.
+
+Book an appointment
+New registrations
+PT
+
+PRAAMS TEST 2052 Fixture 1
+
+P-0232 · 7m ago
+
+PT
+
+PRAAMS TEST 2052 Fixture 2
+
+P-0233 · 7m ago
+
+PT
+
+PRAAMS TEST 2052 Fixture 3
+
+P-0234 · 7m ago
+
+Front-desk shortcuts
+Book appointment
+Find a patient
+By status
+Completed
+0%
+Scheduled
+0%
+Cancelled
+0%
+No-show
+0%
+
+0 appointments in the window

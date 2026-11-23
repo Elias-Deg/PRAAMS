@@ -1,0 +1,37 @@
+{
+  "commands": [
+    {
+      "command": [
+        "C:\\Users\\imkin\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe",
+        "context",
+        "ls",
+        "--format",
+        "{{json .}}"
+      ],
+      "start_eat": "2026-11-02T20:57:36.087377+03:00",
+      "end_eat": "2026-11-02T20:57:36.381410+03:00",
+      "exit_code": 0,
+      "stdout": "{\"Current\":false,\"Description\":\"Current DOCKER_HOST based configuration\",\"DockerEndpoint\":\"npipe:////./pipe/docker_engine\",\"Error\":\"\",\"Name\":\"default\"}\n{\"Current\":true,\"Description\":\"Docker Desktop\",\"DockerEndpoint\":\"npipe:////./pipe/dockerDesktopLinuxEngine\",\"Error\":\"\",\"Name\":\"desktop-linux\"}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\imkin\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe",
+        "--context",
+        "desktop-linux",
+        "version",
+        "--format",
+        "{{json .}}"
+      ],
+      "start_eat": "2026-11-02T20:57:36.381410+03:00",
+      "end_eat": "2026-11-02T20:57:36.659265+03:00",
+      "exit_code": 1,
+      "stdout": "{\"Client\":{\"Version\":\"29.8.0\",\"ApiVersion\":\"1.56\",\"DefaultAPIVersion\":\"1.56\",\"GitCommit\":\"88096ef\",\"GoVersion\":\"go1.26.8\",\"Os\":\"windows\",\"Arch\":\"amd64\",\"BuildTime\":\"Thu Sep  3 21:53:38 2026\",\"Context\":\"desktop-linux\"},\"Server\":null}\n",
+      "stderr": "failed to connect to the docker API at npipe:////./pipe/dockerDesktopLinuxEngine; check if the path is correct and if the daemon is running: open //./pipe/dockerDesktopLinuxEngine: The system cannot find the file specified.\n"
+    }
+  ],
+  "supabase_cli": "not found on PATH or checked Scoop/project/home npm locations",
+  "psql": "not found on PATH",
+  "playwright": "C:/Users/imkin/node_modules/playwright/index.js resolves; no browser launched",
+  "existing_cloud_host_used": false
+}

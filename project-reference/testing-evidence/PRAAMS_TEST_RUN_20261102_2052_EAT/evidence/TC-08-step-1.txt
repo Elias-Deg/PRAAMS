@@ -1,0 +1,32 @@
+Skip to main content
+PRAAMS Clinic
+
+306
+
+Registered patients
+
+Dashboard
+Patients
+Appointments
+Log out
+306
+registered patients
+
+PRAAMS TEST HEALTHCARE_PROFESSIONAL
+
+Healthcare Professional
+
+PT
+← Back to patient record
+Add clinical entry
+
+For
+PRAAMS TEST 2052 Fixture 1
+P-0232
+
+Entries are permanent once saved — they cannot be edited or removed (FR-12).
+
+Visit date & time
+Diagnosis
+Clinical notes (optional)
+Add entry

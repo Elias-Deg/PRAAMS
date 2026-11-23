@@ -1,0 +1,88 @@
+Skip to main content
+PRAAMS Clinic
+
+3
+
+Registered patients
+
+Dashboard
+Patients
+Appointments
+Log out
+Dashboard
+3
+registered patients
+
+PRAAMS TEST HEALTHCARE_PROFESSIONAL
+
+Healthcare Professional
+
+PT
+
+MY APPOINTMENTS TODAY
+
+0
+
+PATIENTS SEEN · THIS WEEK
+
+0
+
+ENTRIES AUTHORED · 30 DAYS
+
+0
+
+MY COMPLETION RATE
+
+0%
+
+My day
+
+No appointments assigned to you today.
+
+Open a patient to review history or add a clinical entry.
+
+My weekly appointments
+5
+4
+3
+1
+0
+Tue
+Wed
+Thu
+Fri
+Sat
+Sun
+Mon
+Booked
+Completed
+My outcomes
+
+Visit completion
+
+Last 30 days · your appointments
+
+0%
+
+Cancellation rate
+
+Last 30 days · your appointments
+
+0%
+
+No-show rate
+
+Last 30 days · your appointments
+
+0%
+By status
+Completed
+0%
+Scheduled
+0%
+Cancelled
+0%
+No-show
+0%
+
+0 appointments in the window

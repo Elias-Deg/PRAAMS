@@ -1,0 +1,24 @@
+{
+  "timestamp_eat": "2026-11-02T21:52:10.397998+03:00",
+  "downloaded_rows": 306,
+  "expected_current_date_patient_rows": 306,
+  "columns": [
+    "Code",
+    "Full name",
+    "Date of birth",
+    "Gender",
+    "Phone",
+    "Registered at",
+    "Registered by"
+  ],
+  "every_nonempty_downloaded_cell_present_in_captured_report": true,
+  "missing_cells": [],
+  "all_downloaded_rows_synthetic": true,
+  "unique_patient_codes": 306,
+  "status": "PASS",
+  "evidence": [
+    "TC-13-report.csv",
+    "TC-13-step-1.txt"
+  ],
+  "limitation": "Cell containment plus unique IDs and row counts, not pixel-by-pixel formatting equivalence; CSV output only, no native PDF download tested."
+}

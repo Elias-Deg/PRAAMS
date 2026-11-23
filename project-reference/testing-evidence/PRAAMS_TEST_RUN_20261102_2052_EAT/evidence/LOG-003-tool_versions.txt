@@ -1,0 +1,8 @@
+COMMAND: C:\Users\imkin\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin\node.exe --version
+START: 2026-11-02T20:56:05.423202+03:00
+END: 2026-11-02T20:56:05.545497+03:00
+EXIT: 0
+STDOUT
+v24.22.1
+
+STDERR

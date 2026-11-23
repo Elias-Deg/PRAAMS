@@ -1,0 +1,30 @@
+[
+  {
+    "command": [
+      "C:\\Users\\imkin\\Documents\\ChatGPT\\PRAAMS \u2014 Senior Project\\testing-evidence\\PRAAMS_TEST_RUN_20261102_2052_EAT\\tools\\supabase.exe",
+      "stop",
+      "--workdir",
+      "C:\\Users\\imkin\\Documents\\ChatGPT\\PRAAMS \u2014 Senior Project\\testing-evidence\\PRAAMS_TEST_RUN_20261102_2052_EAT\\local-supabase"
+    ],
+    "start_eat": "2026-11-02T21:30:56.703566+03:00",
+    "end_eat": "2026-11-02T21:31:02.007085+03:00",
+    "exit_code": 0,
+    "reason": "Regenerate CLI-managed gateway certificate/configuration files lost during initial container recreation. Existing new-test database volume retained."
+  },
+  {
+    "command": [
+      "C:\\Users\\imkin\\Documents\\ChatGPT\\PRAAMS \u2014 Senior Project\\testing-evidence\\PRAAMS_TEST_RUN_20261102_2052_EAT\\tools\\supabase.exe",
+      "start",
+      "--workdir",
+      "C:\\Users\\imkin\\Documents\\ChatGPT\\PRAAMS \u2014 Senior Project\\testing-evidence\\PRAAMS_TEST_RUN_20261102_2052_EAT\\local-supabase",
+      "--network-id",
+      "praams-test-20261102-2052-net",
+      "--exclude",
+      "realtime,storage-api,imgproxy,mailpit,postgres-meta,studio,edge-runtime,logflare,vector,supavisor"
+    ],
+    "start_eat": "2026-11-02T21:31:02.007599+03:00",
+    "end_eat": "2026-11-02T21:31:23.787918+03:00",
+    "exit_code": 0,
+    "reason": "Regenerate CLI-managed gateway certificate/configuration files lost during initial container recreation. Existing new-test database volume retained."
+  }
+]

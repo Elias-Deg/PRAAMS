@@ -1,0 +1,74 @@
+[
+  {
+    "log": "LOG-003",
+    "name": "tool_versions",
+    "command": [
+      "C:\\Users\\imkin\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\node\\bin\\node.exe",
+      "--version"
+    ],
+    "cwd": "C:\\Users\\imkin\\Desktop\\PRAAMS",
+    "start_eat": "2026-11-02T20:56:05.423202+03:00",
+    "end_eat": "2026-11-02T20:56:05.545497+03:00",
+    "exit_code": 0
+  },
+  {
+    "log": "LOG-004",
+    "name": "npm_version",
+    "command": [
+      "C:\\Users\\imkin\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\node\\bin\\node.exe",
+      "C:\\Program Files\\nodejs\\node_modules\\npm\\bin\\npm-cli.js",
+      "--version"
+    ],
+    "cwd": "C:\\Users\\imkin\\Desktop\\PRAAMS",
+    "start_eat": "2026-11-02T20:56:05.549532+03:00",
+    "end_eat": "2026-11-02T20:56:10.271623+03:00",
+    "exit_code": 0
+  },
+  {
+    "log": "LOG-005",
+    "name": "lint",
+    "command": [
+      "C:\\Users\\imkin\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\node\\bin\\node.exe",
+      "C:\\Program Files\\nodejs\\node_modules\\npm\\bin\\npm-cli.js",
+      "run",
+      "lint",
+      "--",
+      "--no-cache"
+    ],
+    "cwd": "C:\\Users\\imkin\\Desktop\\PRAAMS",
+    "start_eat": "2026-11-02T20:56:10.276091+03:00",
+    "end_eat": "2026-11-02T20:57:54.570342+03:00",
+    "exit_code": 0
+  },
+  {
+    "log": "LOG-006",
+    "name": "typescript",
+    "command": [
+      "C:\\Users\\imkin\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\node\\bin\\node.exe",
+      "C:\\Users\\imkin\\Desktop\\PRAAMS\\node_modules\\typescript\\bin\\tsc",
+      "--project",
+      "C:\\Users\\imkin\\Desktop\\PRAAMS\\tsconfig.json",
+      "--noEmit",
+      "--incremental",
+      "false"
+    ],
+    "cwd": "C:\\Users\\imkin\\Desktop\\PRAAMS",
+    "start_eat": "2026-11-02T20:57:54.583445+03:00",
+    "end_eat": "2026-11-02T20:59:09.460261+03:00",
+    "exit_code": 0
+  },
+  {
+    "log": "LOG-007",
+    "name": "pure_tests",
+    "command": [
+      "C:\\Users\\imkin\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\node\\bin\\node.exe",
+      "--test",
+      "--test-reporter=tap",
+      "C:\\Users\\imkin\\Documents\\ChatGPT\\PRAAMS \u2014 Senior Project\\testing-evidence\\PRAAMS_TEST_RUN_20261102_2052_EAT\\evidence\\pure-tests.cjs"
+    ],
+    "cwd": "C:\\Users\\imkin\\Desktop\\PRAAMS",
+    "start_eat": "2026-11-02T20:59:09.497807+03:00",
+    "end_eat": "2026-11-02T20:59:17.272116+03:00",
+    "exit_code": 1
+  }
+]

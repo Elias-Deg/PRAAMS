@@ -1,0 +1,25 @@
+[
+  {
+    "id": "CLEANUP-LOCKOUT",
+    "error": null,
+    "actual": "Reset only the test Receptionist login throttle after TC-02."
+  },
+  {
+    "id": "SUP-RLS-CAPABILITY",
+    "timestamp_utc": "2026-11-02T18:39:49.170Z",
+    "role": "receptionist",
+    "capability": "patients.create revoked",
+    "status": "FAIL",
+    "error": null,
+    "inserted": [
+      {
+        "id": "010dc7eb-7118-4b66-bb96-2cf439a282a9"
+      }
+    ],
+    "actual": "Role-scoped direct REST insert while the application capability was revoked; service role was not used for this probe."
+  },
+  {
+    "id": "CLEANUP-PERMISSION",
+    "actual": "Restored Receptionist patients.create grant through administrator UI."
+  }
+]

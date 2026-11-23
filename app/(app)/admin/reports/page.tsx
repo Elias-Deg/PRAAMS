@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
-import { PrintButton } from "@/components/print-button";import { requireAdministrator } from "@/lib/auth/session";
+import { PrintButton } from "@/components/print-button";import { requirePermission } from "@/lib/auth/session";
 import { todayInAddis } from "@/lib/constants";
 import {
   buildReport,
@@ -23,7 +23,7 @@ const labelClasses = "block text-sm font-bold text-gray-900";
 export default async function ReportsPage({
   searchParams,
 }: PageProps<"/admin/reports">): Promise<React.ReactElement> {
-  await requireAdministrator();
+  await requirePermission("reports.generate");
   const sp = await searchParams;
 
   const rawType = typeof sp.type === "string" ? sp.type : "registrations";

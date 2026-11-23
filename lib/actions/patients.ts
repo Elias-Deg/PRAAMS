@@ -27,9 +27,8 @@ function fieldErrorsOf(error: unknown): Record<string, string> {
 }
 
 /**
- * UC-04 · FR-06/FR-07 — registers a patient. Before inserting we look for
- * potential duplicates on name **and** (phone or DOB); matches are *flagged*,
- * never blocking (FR-07), via ?dup=<ids> surfaced on the detail page.
+ * UC-04 · FR-06/FR-07 — database transaction checks duplicates before insert.
+ * Confirmation requires a one-use receipt bound to this session and details.
  */
 export async function createPatient(
   _prevState: PatientActionState,
@@ -58,48 +57,15 @@ export async function createPatient(
 
   const supabase = await createSupabaseServerClient();
 
-  // --- FR-07 duplicate scan: same name AND (same phone OR same DOB). --------
-  const safeName = fields.fullName.replace(/[%_,()]/g, "");
-  const [byPhone, byDob] = await Promise.all([
-    fields.phone
-      ? supabase
-          .from("patients")
-          .select("id")
-          .ilike("full_name", safeName)
-          .eq("phone", fields.phone)
-          .limit(5)
-      : Promise.resolve({ data: [] as unknown[] }),
-    supabase
-      .from("patients")
-      .select("id")
-      .ilike("full_name", safeName)
-      .eq("date_of_birth", fields.dateOfBirth)
-      .limit(5),
-  ]);
-  const dupIds = Array.from(
-    new Set(
-      [...((byPhone.data ?? []) as { id: string }[]), ...((byDob.data ?? []) as { id: string }[])].map(
-        (row) => row.id,
-      ),
-    ),
-  );
-
-  const actor = await requirePermission("patients.create");
-  const { data: inserted, error } = await supabase
-    .from("patients")
-    .insert({
-      full_name: fields.fullName,
-      date_of_birth: fields.dateOfBirth,
-      gender: fields.gender,
-      phone: fields.phone ?? null,
-      address: fields.address ?? null,
-      emergency_contact: fields.emergencyContact ?? null,
-      registered_by: actor.id,
-    })
-    .select("id")
-    .single();
-
-  if (error || !inserted) {
+  const submittedToken = String(formData.get("reviewToken") ?? "");
+  const confirmation = formData.get("intent") === "confirm-distinct" &&
+    PatientIdSchema.safeParse(submittedToken).success ? submittedToken : null;
+  const { data, error } = await supabase.rpc("register_patient_reviewed", {
+    p_fields: fields, p_confirmation: confirmation,
+  });
+  const result = data as { status: string; id?: string; reviewToken?: string;
+    duplicates?: { id: string; patient_code: string; full_name: string }[] } | null;
+  if (error || !result) {
     return {
       status: "failed",
       values: rawValues,
@@ -107,12 +73,17 @@ export async function createPatient(
     };
   }
 
-  await writeAuditLog(actor.id, "INSERT_PATIENT", "patients", inserted.id);
+  if (result.status === "duplicate-review") {
+    return { status: "duplicate-review", values: rawValues,
+      message: "Possible duplicate patients found. Review these records before registering another patient.",
+      reviewToken: result.reviewToken, duplicates: result.duplicates };
+  }
+  if (result.status !== "saved" || !result.id) return { status: "failed", values: rawValues, message: "Patient registration could not be completed." };
+
+  // The RPC commits the patient and its audit event atomically.
 
   revalidatePath("/patients");
-  redirect(
-    `/patients/${inserted.id}?notice=created${dupIds.length > 0 ? `&dup=${dupIds.join(",")}` : ""}`,
-  );
+  redirect(`/patients/${result.id}?notice=created`);
 }
 
 // --- UC-05 demographic updates & UC-07 clinical entries ---

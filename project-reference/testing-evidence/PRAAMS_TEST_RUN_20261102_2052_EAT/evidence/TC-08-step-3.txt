@@ -1,0 +1,68 @@
+Skip to main content
+PRAAMS Clinic
+
+6
+
+Registered patients
+
+Dashboard
+Patients
+Appointments
+Log out
+6
+registered patients
+
+PRAAMS TEST HEALTHCARE_PROFESSIONAL
+
+Healthcare Professional
+
+PT
+Back to patients
+PT
+PRAAMS TEST 2052 Fixture 1
+P-0232
+
+Other · 26 years · DOB 1 January 2000
++251900002051
+
+Edit details
+Add clinical entry
+Patient details
+ADDRESS
+Synthetic testing address
+EMERGENCY CONTACT
+—
+REGISTERED
+2 Nov 2026, 21:32 by PRAAMS TEST RECEPTIONIST
+PATIENT CODE
+P-0232
+
+Clinical entry added to the permanent record.
+
+×
+Medical history
+3 ENTRIES · PERMANENT (FR-12)
+
+PRAAMS TEST 2052 browser diagnosis
+
+2 Nov 2026, 09:00
+
+Synthetic clinical notes only
+
+Authored by PRAAMS TEST HEALTHCARE_PROFESSIONAL — permanent entry
+
+PRAAMS TEST baseline 2
+
+2 Oct 2026, 09:00
+
+Synthetic history entry
+
+Authored by PRAAMS TEST HEALTHCARE_PROFESSIONAL — permanent entry
+
+PRAAMS TEST baseline 1
+
+1 Oct 2026, 09:00
+
+Synthetic history entry
+
+Authored by PRAAMS TEST HEALTHCARE_PROFESSIONAL — permanent entry

@@ -1,0 +1,51 @@
+{
+  "timestamp_utc": "2026-11-02T18:32:29.752Z",
+  "project_id": "praams-test-20261102-2052",
+  "url": "http://127.0.0.1:55421",
+  "synthetic_only": true,
+  "roles": {
+    "administrator": "0504dc7a-142f-4865-8bfa-79a95185f4c5",
+    "receptionist": "6be70410-fb58-4c57-b4f4-1f7b27822dde",
+    "healthcare_professional": "3f47fe6a-5ca8-4175-ad91-2b3f131b99ab"
+  },
+  "patients": [
+    {
+      "id": "445f1cc2-db5f-435e-80d2-4a9575172e6c",
+      "patient_code": "P-0232",
+      "full_name": "PRAAMS TEST 2052 Fixture 1",
+      "phone": "+251900002051"
+    },
+    {
+      "id": "3ae66eae-2f37-457d-9510-0ecfc315cba8",
+      "patient_code": "P-0233",
+      "full_name": "PRAAMS TEST 2052 Fixture 2",
+      "phone": "+251900002052"
+    },
+    {
+      "id": "7459188d-dceb-4a89-8f60-0d3e02f97653",
+      "patient_code": "P-0234",
+      "full_name": "PRAAMS TEST 2052 Fixture 3",
+      "phone": "+251900002053"
+    }
+  ],
+  "fixture_counts_created": {
+    "staff_accounts": 3,
+    "patients": 3,
+    "medical_records": 2,
+    "appointments": 0
+  },
+  "secret_file": "secrets/.env.testing (gitignored; excluded from package)",
+  "secret_variable_names": [
+    "PRAAMS_TEST_SUPABASE_URL",
+    "PRAAMS_TEST_SUPABASE_ANON_KEY",
+    "PRAAMS_TEST_SUPABASE_SERVICE_ROLE_KEY",
+    "PRAAMS_TEST_ADMIN_EMAIL",
+    "PRAAMS_TEST_ADMIN_PASSWORD",
+    "PRAAMS_TEST_RECEPTIONIST_EMAIL",
+    "PRAAMS_TEST_RECEPTIONIST_PASSWORD",
+    "PRAAMS_TEST_HEALTHCARE_PROFESSIONAL_EMAIL",
+    "PRAAMS_TEST_HEALTHCARE_PROFESSIONAL_PASSWORD",
+    "PRAAMS_TEST_EXTRA_STAFF_PASSWORD"
+  ],
+  "original_seed_executed": false
+}

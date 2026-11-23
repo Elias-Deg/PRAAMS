@@ -81,7 +81,8 @@ export async function createStaff(
     email: fields.email,
     password: fields.password,
     email_confirm: true,
-    user_metadata: { full_name: fields.fullName, role: fields.role },
+    user_metadata: { full_name: fields.fullName },
+    app_metadata: { praams_staff: true, staff_role: fields.role },
   });
 
   if (createErr || !created.user) {

@@ -1,0 +1,47 @@
+Skip to main content
+PRAAMS Clinic
+
+306
+
+Registered patients
+
+Dashboard
+Patients
+Appointments
+Staff
+Permissions
+Reports
+New patient
+Log out
+306
+registered patients
+
+PRAAMS TEST ADMIN
+
+Administrator
+
+PT
+← Back to dashboard
+Administrative reports
+
+Generate date-range reports, view them on screen, print (or save as PDF) and export CSV — UC-12.
+
+Report
+Patient registrations
+Appointment statistics
+Staff activity (audit trail)
+From
+To
+Generate
+Patient registrations
+
+2001-01-01 → 2001-01-01
+
+Print / Save as PDF
+Export CSV
+Total registrations
+0
+
+No data for this range
+
+Try a wider date range.

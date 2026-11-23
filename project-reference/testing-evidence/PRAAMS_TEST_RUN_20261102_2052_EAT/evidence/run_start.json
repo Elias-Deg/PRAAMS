@@ -1,0 +1,8 @@
+{
+  "start_eat": "2026-11-02T20:52:58.123740+03:00",
+  "run_id": "PRAAMS_TEST_RUN_20261102_2052_EAT",
+  "commit": "72ac881b8783d63c363e7b9d673fd8b2e25765f6",
+  "staging_verified": false,
+  "configured_host": "nasfvukoswwlcdqeqhaw.supabase.co",
+  "test_credential_variable_names_found": []
+}

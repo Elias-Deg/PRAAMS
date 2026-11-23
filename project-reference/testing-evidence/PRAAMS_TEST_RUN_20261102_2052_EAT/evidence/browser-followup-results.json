@@ -1,0 +1,281 @@
+[
+  {
+    "tc": "TC-01",
+    "number": "1",
+    "start_utc": "2026-11-02T18:45:42.545Z",
+    "end_utc": "2026-11-02T18:45:44.045Z",
+    "duration_ms": 1499,
+    "url": "http://127.0.0.1:3300/login",
+    "environment": "ENV-02",
+    "log": "LOG-020",
+    "method": "Playwright / installed Edge; real isolated local Next.js and Supabase",
+    "evidence": [
+      "evidence/TC-01-step-1.txt",
+      "evidence/TC-01-step-1.png"
+    ],
+    "actual": "Retested /login after startup; both credentials fields displayed.",
+    "retest_reason": "Initial automation inspected a pending login before completion; no app code changed.",
+    "status": "PASS"
+  },
+  {
+    "tc": "TC-01",
+    "number": "2",
+    "start_utc": "2026-11-02T18:45:44.086Z",
+    "end_utc": "2026-11-02T18:45:44.590Z",
+    "duration_ms": 504,
+    "url": "http://127.0.0.1:3300/login",
+    "environment": "ENV-02",
+    "log": "LOG-020",
+    "method": "Playwright / installed Edge; real isolated local Next.js and Supabase",
+    "evidence": [
+      "evidence/TC-01-step-2.txt",
+      "evidence/TC-01-step-2.png"
+    ],
+    "actual": "Entered dedicated synthetic Receptionist credentials; values omitted.",
+    "status": "PASS"
+  },
+  {
+    "tc": "TC-01",
+    "number": "3",
+    "start_utc": "2026-11-02T18:45:44.623Z",
+    "end_utc": "2026-11-02T18:45:46.650Z",
+    "duration_ms": 2028,
+    "url": "http://127.0.0.1:3300/dashboard",
+    "environment": "ENV-02",
+    "log": "LOG-020",
+    "method": "Playwright / installed Edge; real isolated local Next.js and Supabase",
+    "evidence": [
+      "evidence/TC-01-step-3.txt",
+      "evidence/TC-01-step-3.png"
+    ],
+    "actual": "Submitted valid credentials and waited for completed authentication; observed http://127.0.0.1:3300/dashboard",
+    "retest_reason": "Initial 1.5-second probe ran while button said Signing in; no failed authentication was observed.",
+    "status": "PASS"
+  },
+  {
+    "tc": "TC-01",
+    "number": "4",
+    "start_utc": "2026-11-02T18:45:46.680Z",
+    "end_utc": "2026-11-02T18:45:46.951Z",
+    "duration_ms": 271,
+    "url": "http://127.0.0.1:3300/dashboard",
+    "environment": "ENV-02",
+    "log": "LOG-020",
+    "method": "Playwright / installed Edge; real isolated local Next.js and Supabase",
+    "evidence": [
+      "evidence/TC-01-step-4.txt",
+      "evidence/TC-01-step-4.png"
+    ],
+    "actual": "Completed redirect displayed /dashboard with synthetic Receptionist identity and role-specific navigation/content.",
+    "status": "PASS"
+  },
+  {
+    "tc": "TC-03",
+    "number": "1",
+    "start_utc": "2026-11-02T18:46:07.098Z",
+    "end_utc": "2026-11-02T18:46:13.194Z",
+    "duration_ms": 6096,
+    "url": "http://127.0.0.1:3300/admin/staff/new",
+    "environment": "ENV-02",
+    "log": "LOG-020",
+    "method": "Playwright / installed Edge; real isolated local Next.js and Supabase",
+    "evidence": [
+      "evidence/TC-03-step-1.txt",
+      "evidence/TC-03-step-1.png"
+    ],
+    "actual": "Selected + New account (plan Add New Staff equivalent); waited for route loading to finish; new staff form displayed.",
+    "retest_reason": "Initial probe captured Loading staff while navigation was in progress; preserved as an automation limitation.",
+    "status": "PASS"
+  },
+  {
+    "tc": "TC-11",
+    "number": "3",
+    "start_utc": "2026-11-02T18:46:16.024Z",
+    "end_utc": "2026-11-02T18:46:23.591Z",
+    "duration_ms": 7568,
+    "url": "http://127.0.0.1:3300/appointments/c7ac13ee-7365-42ec-9ac7-f425c2094597",
+    "environment": "ENV-02",
+    "log": "LOG-020",
+    "method": "Playwright / installed Edge; real isolated local Next.js and Supabase",
+    "evidence": [
+      "evidence/TC-11-step-3.txt",
+      "evidence/TC-11-step-3.png"
+    ],
+    "actual": "Native confirmation displayed: Cancel PRAAMS TEST 2052 Fixture 3's appointment on Wed, 4 Nov 2026, 10:00?. Dismissed after observation, then reopened for step 4; no cancellation performed during step 3.",
+    "retest_reason": "Corrected test automation to handle native confirmation before awaiting click completion; initial attempt did not establish a result.",
+    "status": "PASS"
+  },
+  {
+    "tc": "TC-11",
+    "number": "4",
+    "start_utc": "2026-11-02T18:46:23.613Z",
+    "end_utc": "2026-11-02T18:46:25.848Z",
+    "duration_ms": 2235,
+    "url": "http://127.0.0.1:3300/appointments?notice=cancelled&date=2026-11-04",
+    "environment": "ENV-02",
+    "log": "LOG-020",
+    "method": "Playwright / installed Edge; real isolated local Next.js and Supabase",
+    "evidence": [
+      "evidence/TC-11-step-4.txt",
+      "evidence/TC-11-step-4.png"
+    ],
+    "actual": "Reopened and accepted native confirmation; persisted different appointment status=cancelled",
+    "status": "PASS"
+  },
+  {
+    "tc": "TC-12",
+    "number": "1",
+    "start_utc": "2026-11-02T18:46:25.863Z",
+    "end_utc": "2026-11-02T18:46:28.382Z",
+    "duration_ms": 2519,
+    "url": "http://127.0.0.1:3300/appointments",
+    "environment": "ENV-02",
+    "log": "LOG-020",
+    "method": "Playwright / installed Edge; real isolated local Next.js and Supabase",
+    "evidence": [
+      "evidence/TC-12-step-1.txt",
+      "evidence/TC-12-step-1.png"
+    ],
+    "actual": "Navigated to /appointments; calendar interface displayed.",
+    "status": "PASS"
+  },
+  {
+    "tc": "TC-12",
+    "number": "2",
+    "start_utc": "2026-11-02T18:46:28.563Z",
+    "end_utc": "2026-11-02T18:46:36.157Z",
+    "duration_ms": 7594,
+    "url": "http://127.0.0.1:3300/appointments?date=2026-11-04&view=month",
+    "environment": "ENV-02",
+    "log": "LOG-020",
+    "method": "Playwright / installed Edge; real isolated local Next.js and Supabase",
+    "evidence": [
+      "evidence/TC-12-step-2.txt",
+      "evidence/TC-12-step-2.png"
+    ],
+    "actual": "Changed day/week/month and date filter; observed [{\"view\":\"day\",\"url\":\"http://127.0.0.1:3300/appointments?date=2026-11-04&view=day\",\"bookingLinks\":1},{\"view\":\"week\",\"url\":\"http://127.0.0.1:3300/appointments?date=2026-11-04&view=week\",\"bookingLinks\":1},{\"view\":\"month\",\"url\":\"http://127.0.0.1:3300/appointments?date=2026-11-04&view=month\",\"bookingLinks\":1}]",
+    "status": "PASS"
+  },
+  {
+    "tc": "TC-12",
+    "number": "3",
+    "start_utc": "2026-11-02T18:46:36.205Z",
+    "end_utc": "2026-11-02T18:46:39.969Z",
+    "duration_ms": 3764,
+    "url": "http://127.0.0.1:3300/appointments/a3ea22f2-8089-41b1-b9f5-3c8ebd95f25d",
+    "environment": "ENV-02",
+    "log": "LOG-020",
+    "method": "Playwright / installed Edge; real isolated local Next.js and Supabase",
+    "evidence": [
+      "evidence/TC-12-step-3.txt",
+      "evidence/TC-12-step-3.png"
+    ],
+    "actual": "Compared appointment details with stored row {\"patient_id\":\"03bef45a-bfa1-48bb-9159-2753488a33c2\",\"date_time\":\"2026-11-04T06:30:00+00:00\",\"status\":\"scheduled\"}; UI patient/time/status captured in EAT.",
+    "status": "PASS"
+  },
+  {
+    "tc": "TC-13",
+    "number": "1",
+    "start_utc": "2026-11-02T18:46:45.082Z",
+    "end_utc": "2026-11-02T18:46:57.238Z",
+    "duration_ms": 12155,
+    "url": "http://127.0.0.1:3300/admin/reports?type=registrations&from=2026-11-02&to=2026-11-02",
+    "environment": "ENV-02",
+    "log": "LOG-020",
+    "method": "Playwright / installed Edge; real isolated local Next.js and Supabase",
+    "evidence": [
+      "evidence/TC-13-step-1.txt",
+      "evidence/TC-13-step-1.png"
+    ],
+    "actual": "Selected registrations report and current test date; generated on-screen report included synthetic patient rows.",
+    "status": "PASS"
+  },
+  {
+    "tc": "TC-13",
+    "number": "2",
+    "start_utc": "2026-11-02T18:46:57.295Z",
+    "end_utc": "2026-11-02T18:47:08.342Z",
+    "duration_ms": 11047,
+    "url": "http://127.0.0.1:3300/admin/reports?type=registrations&from=2026-11-02&to=2026-11-02",
+    "environment": "ENV-02",
+    "log": "LOG-020",
+    "method": "Playwright / installed Edge; real isolated local Next.js and Supabase",
+    "evidence": [
+      "evidence/TC-13-step-2.txt",
+      "evidence/TC-13-step-2.png"
+    ],
+    "actual": "Downloaded praams-registrations-2026-11-02_to_2026-11-02.csv as CSV; contains registered synthetic patient; reference DB date-range patient count=306. Browser print was not used.",
+    "download": "evidence/TC-13-report.csv",
+    "status": "PASS"
+  },
+  {
+    "tc": "TC-13",
+    "number": "3",
+    "start_utc": "2026-11-02T18:47:08.466Z",
+    "end_utc": "2026-11-02T18:47:19.826Z",
+    "duration_ms": 11360,
+    "url": "http://127.0.0.1:3300/admin/reports?type=registrations&from=2001-01-01&to=2001-01-01",
+    "environment": "ENV-02",
+    "log": "LOG-020",
+    "method": "Playwright / installed Edge; real isolated local Next.js and Supabase",
+    "evidence": [
+      "evidence/TC-13-step-3.txt",
+      "evidence/TC-13-step-3.png"
+    ],
+    "actual": "Selected empty 2001-01-01 range; visible message: No data for this range",
+    "status": "PASS"
+  },
+  {
+    "tc": "TC-14",
+    "number": "1",
+    "start_utc": "2026-11-02T18:47:25.299Z",
+    "end_utc": "2026-11-02T18:47:28.215Z",
+    "duration_ms": 2916,
+    "url": "http://127.0.0.1:3300/dashboard",
+    "environment": "ENV-02",
+    "log": "LOG-020",
+    "method": "Playwright / installed Edge; real isolated local Next.js and Supabase",
+    "evidence": [
+      "evidence/TC-14-step-1.txt",
+      "evidence/TC-14-step-1.png"
+    ],
+    "actual": "Direct Receptionist /admin/reports navigation ended at http://127.0.0.1:3300/dashboard; report content absent=true; explicit access-denied message=false",
+    "defect": "DEF-009",
+    "status": "FAIL"
+  },
+  {
+    "tc": "TC-14",
+    "number": "2",
+    "start_utc": "2026-11-02T18:47:28.224Z",
+    "end_utc": "2026-11-02T18:47:28.792Z",
+    "duration_ms": 569,
+    "url": "http://127.0.0.1:3300/dashboard",
+    "environment": "ENV-02",
+    "log": "LOG-020",
+    "method": "Playwright / installed Edge; real isolated local Next.js and Supabase",
+    "evidence": [
+      "evidence/TC-14-step-2.txt",
+      "evidence/TC-14-step-2.png"
+    ],
+    "actual": "Receptionist-scoped REST SELECT audit_logs returned {\"error\":null,\"rows\":0}; Administrator could see 10 rows. Successful empty selection represents RLS row filtering, not a service-role probe.",
+    "status": "PASS"
+  },
+  {
+    "tc": "TC-14",
+    "number": "3",
+    "start_utc": "2026-11-02T18:47:28.811Z",
+    "end_utc": "2026-11-02T18:47:29.056Z",
+    "duration_ms": 245,
+    "url": "http://127.0.0.1:3300/dashboard",
+    "environment": "ENV-02",
+    "log": "LOG-020",
+    "method": "Playwright / installed Edge; real isolated local Next.js and Supabase",
+    "evidence": [
+      "evidence/TC-14-step-3.txt",
+      "evidence/TC-14-step-3.png"
+    ],
+    "actual": "Administrator-scoped audit comparison after direct page/RLS attempts found new rows []; no denied-access audit entry observed.",
+    "defect": "DEF-010",
+    "status": "FAIL"
+  }
+]

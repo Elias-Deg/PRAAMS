@@ -1,0 +1,53 @@
+{
+  "timestamp_eat": "2026-11-02T21:23:42.116561+03:00",
+  "repository": "C:\\Users\\imkin\\Desktop\\PRAAMS",
+  "branch": "main",
+  "commit": "72ac881b8783d63c363e7b9d673fd8b2e25765f6",
+  "same_as_earlier_audit": true,
+  "worktree_status": "?? Chapter_2_redrawn/\n?? Chapter_3/\n?? PRAAMS_CODEBASE_HANDOVER.md\n?? PRAAMS_Figures.zip\n?? PRAAMS_IMPLEMENTATION_SOURCE_PACK.md\n?? project-reference/",
+  "installed_packages": {
+    "next": "16.3.3",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "@supabase/ssr": "0.12.5",
+    "@supabase/supabase-js": "2.112.4",
+    "typescript": "5.9.3",
+    "zod": "4.4.3",
+    "eslint": "9.39.5",
+    "tsx": "4.23.12"
+  },
+  "references": {
+    "project-reference/PRAAMS Test Plan.docx": {
+      "exists": true,
+      "sha256": "986a2c3491e9f6939051403eab29b8a980242f7f718906e1e27369b46575a53c"
+    },
+    "project-reference/PRAAMS Test Plan (2).docx": {
+      "exists": true,
+      "sha256": "39fbbd0b2a24551cb98c41f6196fa614ff085b8df339c8b6de343b1464c293f4"
+    },
+    "project-reference/Senior Doc.docx": {
+      "exists": true,
+      "sha256": "9af91cada5a70ee7b2f50a5cc147df77eccccb793943ca0b2e289abdb4338e4b"
+    },
+    "project-reference/Requirement analysis and specification.pdf": {
+      "exists": true,
+      "sha256": "223049f619776bb8e31916467ed21ee243f6b3acf0623d673475d5fa0f9a9144"
+    },
+    "PRAAMS_IMPLEMENTATION_SOURCE_PACK.md": {
+      "exists": true,
+      "sha256": "395c50c3d509b34fa563c66301a15c31363ae2742df64465ce547386f29b4136"
+    },
+    "PRAAMS_CODEBASE_HANDOVER.md": {
+      "exists": true,
+      "sha256": "71253ab2bf6f03db4f44644d84e28af8a2f0ede144ec25ba94006a5b618ee9e5"
+    },
+    "project-reference\\Senior Project Deleverables Guideline & References+\\Senior Project Deleverables Guideline & References+\\Project deliverables guideline V 1.4.3.pdf": {
+      "exists": true,
+      "sha256": "8392fc1626b604eb86f7b8c6ecf2b4a109cd5df4e9ccd97711dd8310df187cff"
+    }
+  },
+  "app_url_planned": "http://127.0.0.1:3300",
+  "environment_file_sha256_before_app_tests": "75ee59d01edff58a46a8334e274c43aa7be7b59394aa50a8956c1a27beec946b",
+  "advisor_baseline_approval": "UNVERIFIED",
+  "uat": "PENDING HUMAN PARTICIPATION"
+}

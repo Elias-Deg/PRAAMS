@@ -1,0 +1,30 @@
+{
+  "log": "LOG-033",
+  "method": "Targeted completed-render check after URL-only route probe reported a possible failure",
+  "role": "receptionist",
+  "status": "PASS",
+  "observations": [
+    {
+      "timestamp_utc": "2026-11-02T19:05:14.163Z",
+      "url": "http://127.0.0.1:3300/dashboard",
+      "admin_heading_visible": false,
+      "new_account_link_count": 0,
+      "role_identity_visible": true
+    },
+    {
+      "timestamp_utc": "2026-11-02T19:05:15.282Z",
+      "url": "http://127.0.0.1:3300/dashboard",
+      "admin_heading_visible": false,
+      "new_account_link_count": 0,
+      "role_identity_visible": true
+    },
+    {
+      "timestamp_utc": "2026-11-02T19:05:18.308Z",
+      "url": "http://127.0.0.1:3300/dashboard",
+      "admin_heading_visible": false,
+      "new_account_link_count": 0,
+      "role_identity_visible": true
+    }
+  ],
+  "limitation": "Initial route matrix recorded final URL immediately after network idle; privilege visibility and completed redirect are checked here."
+}

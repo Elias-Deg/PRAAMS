@@ -1,0 +1,12 @@
+{
+  "log": "LOG-022",
+  "command": [
+    "C:\\Users\\imkin\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\node\\bin\\node.exe",
+    "C:\\Users\\imkin\\Documents\\ChatGPT\\PRAAMS \u2014 Senior Project\\testing-evidence\\PRAAMS_TEST_RUN_20261102_2052_EAT\\evidence\\rls_checks.cjs"
+  ],
+  "start_eat": "2026-11-02T21:43:05.840407+03:00",
+  "end_eat": "2026-11-02T21:43:08.268178+03:00",
+  "exit_code": 0,
+  "stdout": "RLS-001 PASS\nRLS-002 PASS\nRLS-003 PASS\nRLS-004 PASS\nRLS-005 PASS\nCONCURRENCY-002 FAIL\nRLS-SLOT-001 FAIL\n",
+  "stderr": ""
+}

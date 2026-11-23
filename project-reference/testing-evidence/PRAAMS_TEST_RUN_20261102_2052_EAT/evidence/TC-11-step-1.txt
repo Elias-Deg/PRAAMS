@@ -1,0 +1,60 @@
+Skip to main content
+PRAAMS Clinic
+
+6
+
+Registered patients
+
+Dashboard
+Patients
+Appointments
+New patient
+Log out
+6
+registered patients
+
+PRAAMS TEST RECEPTIONIST
+
+Receptionist
+
+PT
+← Back to calendar
+Tue, 3 Nov 2026, 09:00
+Scheduled
+PATIENT
+PRAAMS TEST 2052 RegisteredP-0236
+HEALTHCARE PROFESSIONAL
+PRAAMS TEST HEALTHCARE_PROFESSIONAL
+BOOKED BY
+PRAAMS TEST RECEPTIONIST
+REASON
+PRAAMS TEST 2052 booking
+RESCHEDULE
+New date
+AVAILABLE TIME SLOTS
+09:00
+09:30
+10:00
+10:30
+11:00
+11:30
+12:00
+12:30
+13:00
+13:30
+14:00
+14:30
+15:00
+15:30
+16:00
+16:30
+
+16 of 16 slots free · 30-minute visits · 09:00–17:00
+
+Reason (optional)
+Confirm new time
+CANCEL VISIT
+
+Frees the slot immediately. The patient keeps their record; the entry stays on the audit trail.
+
+Cancel appointment…

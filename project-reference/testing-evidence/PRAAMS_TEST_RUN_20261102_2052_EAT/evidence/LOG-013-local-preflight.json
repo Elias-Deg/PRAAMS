@@ -1,0 +1,20 @@
+{
+  "timestamp_eat": "2026-11-02T21:19:50.998654+03:00",
+  "project_id": "praams-test-20261102-2052",
+  "workdir": "C:\\Users\\imkin\\Documents\\ChatGPT\\PRAAMS \u2014 Senior Project\\testing-evidence\\PRAAMS_TEST_RUN_20261102_2052_EAT\\local-supabase",
+  "docker_context": "desktop-linux",
+  "docker_endpoint": "local Windows named pipe",
+  "network": "praams-test-20261102-2052-net",
+  "new_unlinked_project": true,
+  "remote_project_ref_present": false,
+  "original_env_copied": false,
+  "original_seed_enabled": false,
+  "config_sha256": "032501d61554280756058383d38eeda728ed64954e6216b26345b08bc059c226",
+  "migration_hashes": {
+    "20260827000000_init_praams.sql": "702026e39d39e73fa57ac7261b5998e55caa41d2a92820ad077d32bf7e839fa4",
+    "20260827000010_login_security.sql": "a017392e80b59d233898070bacf21760cf393da0dd2e92c485058726ad2e058c",
+    "20260827000020_role_permissions.sql": "81187e34724b89094d77f6d74331815872a8e40cc36e852774d4a7404fe45f34",
+    "20260827000030_appointment_slots.sql": "d1602743f1c2f834958ae986eba155c7a124da339c0e9ba9470c5ae64a5cc14b",
+    "20260827000040_profiles_directory_rls.sql": "50a1eea4533e45a3b00e7c24a9ba0612ffecd820810cb21b42fcc2c3cf22669e"
+  }
+}

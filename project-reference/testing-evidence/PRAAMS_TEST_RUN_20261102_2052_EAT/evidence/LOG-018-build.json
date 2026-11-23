@@ -1,0 +1,14 @@
+{
+  "start_eat": "2026-11-02T21:34:48.413855+03:00",
+  "end_eat": "2026-11-02T21:36:51.317944+03:00",
+  "command": [
+    "C:\\Users\\imkin\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\node\\bin\\node.exe",
+    "C:\\Program Files\\nodejs\\node_modules\\npm\\bin\\npm-cli.js",
+    "run",
+    "build"
+  ],
+  "cwd": "C:\\Users\\imkin\\Documents\\ChatGPT\\PRAAMS \u2014 Senior Project\\testing-evidence\\PRAAMS_TEST_RUN_20261102_2052_EAT\\isolated-app",
+  "database_target": "http://127.0.0.1:55421",
+  "exit_code": 0,
+  "output": "\n> praams@0.1.0 build\n> next build\n\n\u25b2 Next.js 16.3.3 (Turbopack)\n\u2713 Running next.config.ts took 1204ms\n\n  Creating an optimized production build ...\n\u2713 Compiled successfully in 71s\n  Running TypeScript ...\n  Finished TypeScript in 17.0s ...\n  Collecting page data using 11 workers ...\n  Generating static pages using 11 workers (0/17) ...\n  Generating static pages using 11 workers (4/17) \n  Generating static pages using 11 workers (8/17) \n  Generating static pages using 11 workers (12/17) \n\u2713 Generating static pages using 11 workers (17/17) in 8.2s\n  Finalizing page optimization ...\n\nRoute (app)\n\u250c \u25cb /\n\u251c \u25cb /_not-found\n\u251c \u0192 /admin/permissions\n\u251c \u0192 /admin/reports\n\u251c \u0192 /admin/reports/export\n\u251c \u0192 /admin/staff\n\u251c \u0192 /admin/staff/[id]\n\u251c \u0192 /admin/staff/new\n\u251c \u0192 /api/appointments/slots\n\u251c \u0192 /api/patients/search\n\u251c \u0192 /appointments\n\u251c \u0192 /appointments/[id]\n\u251c \u0192 /appointments/new\n\u251c \u0192 /dashboard\n\u251c \u0192 /login\n\u251c \u0192 /patients\n\u251c \u0192 /patients/[id]\n\u251c \u0192 /patients/[id]/edit\n\u251c \u0192 /patients/[id]/records/new\n\u2514 \u0192 /patients/new\n\n\n\u0192 Proxy (Middleware)\n\n\u25cb  (Static)   prerendered as static content\n\u0192  (Dynamic)  server-rendered on demand\n\n\n"
+}

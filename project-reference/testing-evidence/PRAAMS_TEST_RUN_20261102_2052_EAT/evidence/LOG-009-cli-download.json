@@ -1,0 +1,11 @@
+{
+  "start_eat": "2026-11-02T21:17:37.117562+03:00",
+  "end_eat": "2026-11-02T21:18:33.638098+03:00",
+  "release": "v3.0.0",
+  "url": "https://github.com/supabase/cli/releases/download/v3.0.0/supabase_3.0.0_windows_amd64.tar.gz",
+  "archive_sha256": "3c21a2770882c7ea029715c7125f6c18c98806ae4dc7e5ad5b6e5904a5a56007",
+  "checksum_verified": true,
+  "version": "3.0.0",
+  "exit_code": 0,
+  "authorization": "User explicitly approved local CLI and Docker image downloads; no cloud use."
+}

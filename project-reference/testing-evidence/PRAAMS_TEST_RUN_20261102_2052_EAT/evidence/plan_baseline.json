@@ -1,0 +1,665 @@
+{
+  "path": "project-reference/PRAAMS Test Plan.docx",
+  "sha256": "986a2c3491e9f6939051403eab29b8a980242f7f718906e1e27369b46575a53c",
+  "cases": [
+    {
+      "id": "TC-01",
+      "description": "Login – Valid Credentials",
+      "steps": [
+        {
+          "number": "1",
+          "description": "Navigate to /login",
+          "expected": "Login page is displayed with email and password fields",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "number": "2",
+          "description": "Enter a valid, email and password",
+          "expected": "Fields accept input",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "number": "3",
+          "description": "Submit the login form",
+          "expected": "Credentials are validated against stored account records",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "number": "4",
+          "description": "Observe login redirect",
+          "expected": "User is redirected to /dashboard showing role-specific content",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TC-02",
+      "description": "Login – Invalid Credentials and Account Lockout",
+      "steps": [
+        {
+          "number": "1",
+          "description": "Enter a valid email with an incorrect password and submit",
+          "expected": "An error message is displayed and user remains on the login page",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "number": "2",
+          "description": "Repeat step 1 four more times",
+          "expected": "After the 5th failed attemp the account is temporarily locked",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "number": "3",
+          "description": "Attempt to log in again with the correct password while locked",
+          "expected": "Login is rejected with a lockout message, not the normal invalid credentials message",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TC-03",
+      "description": "Manage Staff Accounts , Create New Staff",
+      "steps": [
+        {
+          "number": "1",
+          "description": "Navigate to /admin/staff and select \"Add New Staff\"",
+          "expected": "New staff form is displayed",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "number": "2",
+          "description": "Enter name, a new email, phone, and select a role (e.g., Healthcare Professional)",
+          "expected": "Fields accept input",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "number": "3",
+          "description": "Submit the form",
+          "expected": "New staff account is created and appears in the staff list with the correct role",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "number": "4",
+          "description": "Attempt to create a second account using the same email",
+          "expected": "System displays a duplicate-account error and does not create a second record",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TC-04",
+      "description": "Configure Role-Based Access Permissions",
+      "steps": [
+        {
+          "number": "1",
+          "description": "Navigate to /admin/permissions and select the Receptionist role",
+          "expected": "Current permission set for Receptionist is displayed",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "number": "2",
+          "description": "Toggle a permission and save",
+          "expected": "Change is saved without error",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "number": "3",
+          "description": "Log in as a Receptionist user",
+          "expected": "The updated permission set is reflected in what the Receptionist can access",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TC-05",
+      "description": "Register New Patient which is including Duplicate Detection",
+      "steps": [
+        {
+          "number": "1",
+          "description": "Navigate to /patients/new and submit the form with required fields left blank",
+          "expected": "form is not submitted and errors are shown",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "number": "2",
+          "description": "Fill in all required fields with valid, new patient data and submit",
+          "expected": "Patient record is created; a unique patient ID is generated and displayed",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "number": "3",
+          "description": "Attempt to register a second patient using the same name, phone number, and date of birth as an existing patient",
+          "expected": "System notifies the entry as a possible duplicate for receptionist review before creating a new record",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "number": "4",
+          "description": "Confirm the retrieval time for the newly created record",
+          "expected": "Record is retrievable in under 3 seconds (NFR-01)",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TC-06",
+      "description": "Update Patient Information",
+      "steps": [
+        {
+          "number": "1",
+          "description": "Open an existing patient's record and select \"Edit Information\"",
+          "expected": "Editable form is pre-filled with the patient's current data",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "number": "2",
+          "description": "Change the phone number and address, then save",
+          "expected": "Record is updated and the new values are reflected on the patient's page",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "number": "3",
+          "description": "Attempt to save with an invalid value (e.g., an empty required field)",
+          "expected": "Validation error is shown; the invalid save is prevented",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TC-07",
+      "description": "Search  Patient Record",
+      "steps": [
+        {
+          "number": "1",
+          "description": "Search by the patient's full name",
+          "expected": "Matching patient appears in results",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "number": "2",
+          "description": "Search by the patient's ID",
+          "expected": "Same patient appears in results",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "number": "3",
+          "description": "Search by the patient's phone number",
+          "expected": "Same patient appears in results",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "number": "4",
+          "description": "Search using a term that matches no patient",
+          "expected": "A \"no results found\" message is displayed, not an error or blank crash",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "number": "5",
+          "description": "Select the patient from results",
+          "expected": "Full patient record is displayed within 3 seconds (NFR-01)",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TC-08",
+      "description": "Add Medical Record Entry",
+      "steps": [
+        {
+          "number": "1",
+          "description": "Open a patient's record and select \"Add Medical Entry\"",
+          "expected": "Entry form is displayed",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "number": "2",
+          "description": "Enter visit date, diagnosis, and clinical notes, then submit",
+          "expected": "Entry is saved and appears in the patient's medical history",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "number": "3",
+          "description": "Inspect the saved entry",
+          "expected": "Entry shows the correct timestamp and is attributed to the logged-in professional",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "number": "4",
+          "description": "Check the audit log for this action",
+          "expected": "A audit log entry exists (NFR-10)",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TC-09",
+      "description": "View Medical History",
+      "steps": [
+        {
+          "number": "1",
+          "description": "Open the patient's record and select \"Medical History\"",
+          "expected": "All past entries are displayed",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "number": "2",
+          "description": "Check the ordering of entries",
+          "expected": "Entries are shown most-recent-first",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TC-10",
+      "description": "Schedule Appointment including Double-Booking Prevention",
+      "steps": [
+        {
+          "number": "1",
+          "description": "Search for and select the patient",
+          "expected": "Patient is selected for booking",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "number": "2",
+          "description": "Select a healthcare professional and date",
+          "expected": "Available time slots are displayed",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "number": "3",
+          "description": "Select an open slot, enter a reason, and confirm",
+          "expected": "Appointment is created with status \"Scheduled\" and appears on the calendar",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "number": "4",
+          "description": "Attempt to book a second appointment for the same healthcare professional at the exact same slot",
+          "expected": "System prevents the double-booking and notifies the receptionist the slot is no longer available",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TC-11",
+      "description": "Reschedule or Cancel Appointment",
+      "steps": [
+        {
+          "number": "1",
+          "description": "Locate the appointment and select \"Reschedule\"",
+          "expected": "An available new slot can be selected",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "number": "2",
+          "description": "Confirm the new slot",
+          "expected": "Appointment is updated to the new date/time",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "number": "3",
+          "description": "Locate a different existing appointment and select \"Cancel\"",
+          "expected": "Confirmation is shown",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "number": "4",
+          "description": "Confirm cancellation",
+          "expected": "Appointment status updates to \"Cancelled\"",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TC-12",
+      "description": "View Appointment Calendar",
+      "steps": [
+        {
+          "number": "1",
+          "description": "Navigate to /appointments",
+          "expected": "Calendar/list view of appointments is displayed",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "number": "2",
+          "description": "Switch between day/week/month view (if available) or filter by date range",
+          "expected": "Displayed appointments update to match the selected range",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "number": "3",
+          "description": "Confirm appointment details shown (patient, time, status)",
+          "expected": "Details match the underlying appointment records",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TC-13",
+      "description": "Generate Administrative Report",
+      "steps": [
+        {
+          "number": "1",
+          "description": "Navigate to /admin/reports, select a report type and a date range with data",
+          "expected": "Report is generated and displayed on screen",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "number": "2",
+          "description": "Export the report (PDF or CSV)",
+          "expected": "File downloads successfully and contains data matching the real report",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "number": "3",
+          "description": "Select a date range with no matching data",
+          "expected": "System displays a \"no records found\" message rather than an empty report",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TC-14",
+      "description": "Unauthorized Access Attempt",
+      "steps": [
+        {
+          "number": "1",
+          "description": "While logged in as Receptionist, attempt to navigate directly to /admin/reports by URL",
+          "expected": "Access is denied with a clear message; the reports page content is not shown",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "number": "2",
+          "description": "Using Supabase Studio (or an equivalent direct-query tool), attempt to query the audit_logs table using the Receptionist's session",
+          "expected": "Query is denied by Row Level Security, confirming the restriction is enforced at the database level and not only hidden in the UI",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "number": "3",
+          "description": "Check the audit log as an Administrator",
+          "expected": "The denied access attempt is recorded",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TC-15",
+      "description": "Session Timeout After Inactivity",
+      "steps": [
+        {
+          "number": "1",
+          "description": "Log in and leave the session idle for longer than the configured inactivity threshold",
+          "expected": "Session expires automatically",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "number": "2",
+          "description": "Attempt to perform an action (e.g., open a patient record) after the timeout",
+          "expected": "User is redirected to the login page rather than able to continue the expired session",
+          "existing_result_cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    }
+  ],
+  "context": [
+    "PRAAMS-TP-2026-01 , Version 1.0,  Sep 1, 2026 .",
+    "8. Entry Criteria",
+    "9. Exit Criteria",
+    "There are no open Critical or High-severity defects and a defect is Critical if it enables unauthorized role to access data or functionality that they are not entitled to, or if it causes data loss; High if it renders a core use case unavailable",
+    "12. Test Completeness",
+    "All Critical and High defects discovered during this phase are resolved and re-tested"
+  ]
+}

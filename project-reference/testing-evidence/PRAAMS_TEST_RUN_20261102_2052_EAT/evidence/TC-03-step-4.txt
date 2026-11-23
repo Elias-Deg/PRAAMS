@@ -1,0 +1,42 @@
+Skip to main content
+PRAAMS Clinic
+
+3
+
+Registered patients
+
+Dashboard
+Patients
+Appointments
+Staff
+Permissions
+Reports
+New patient
+Log out
+3
+registered patients
+
+PRAAMS TEST ADMIN
+
+Administrator
+
+PT
+← Back to staff list
+New staff account
+
+Creates a Supabase Auth login plus the matching profile row. The account becomes usable immediately after creation.
+
+An account with this email already exists.
+Full name
+Email address
+Phone (optional)
+Role
+Choose a role…
+Receptionist
+Healthcare Professional
+Administrator
+Initial temporary password
+
+At least 8 characters, including a letter, a number and a symbol. Hand these credentials to the staff member in person; they should change their password at first sign-in (self-service change arrives with a later phase).
+
+Create account

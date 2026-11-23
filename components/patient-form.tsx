@@ -1,6 +1,7 @@
 "use client";
 
-import { useActionState } from "react";
+import { useActionState, useState } from "react";
+import Link from "next/link";
 
 import { createPatient, updatePatient } from "@/lib/actions/patients";
 import type { PatientActionState } from "@/lib/validation/patient";
@@ -49,10 +50,28 @@ export function PatientForm({
     mode === "create" ? createPatient : updatePatient,
     INITIAL_STATE,
   );
+  const [reviewDismissed, setReviewDismissed] = useState(false);
+  const reviewing = mode === "create" && state.status === "duplicate-review" && !reviewDismissed;
 
   return (
-    <form action={formAction} className="space-y-5" noValidate>
+    <form action={formAction} onSubmit={() => setReviewDismissed(false)} className="space-y-5" noValidate>
       {mode === "edit" && <input type="hidden" name="id" value={patientId} />}
+      {reviewing && <input type="hidden" name="reviewToken" value={state.reviewToken} />}
+
+      {reviewing && (
+        <section aria-label="Review possible duplicate patients" className="rounded-2xl border-l-4 border-accent bg-navy-tint p-4">
+          <h2 className="font-bold text-gray-900">Review possible duplicates before saving</h2>
+          <ul className="mt-3 space-y-2">
+            {state.duplicates?.map((patient) => (
+              <li key={patient.id}><Link className="font-semibold text-navy underline" href={`/patients/${patient.id}`}>
+                Open {patient.full_name} ({patient.patient_code})
+              </Link></li>
+            ))}
+          </ul>
+          <p className="mt-3 text-sm text-gray-600">No new record has been created. Open an existing record, edit the details, or confirm below that this is a different patient.</p>
+          <button type="button" disabled={pending} onClick={() => setReviewDismissed(true)} className="mt-3 font-semibold text-navy underline">Return to editing</button>
+        </section>
+      )}
 
       {state.message && (
         <div
@@ -80,7 +99,7 @@ export function PatientForm({
           id="fullName"
           name="fullName"
           autoComplete="off"
-          defaultValue={initial?.fullName ?? ""}
+          defaultValue={state.values?.fullName ?? initial?.fullName ?? ""}
           aria-invalid={state.fieldErrors?.fullName ? true : undefined}
           placeholder="e.g. Selam Tesfaye"
           className={`${state.fieldErrors?.fullName ? "border-status-cancelled" : ""} ${inputClasses}`}
@@ -98,7 +117,7 @@ export function PatientForm({
             name="dateOfBirth"
             type="date"
             max={new Date().toISOString().slice(0, 10)}
-            defaultValue={initial?.dateOfBirth ?? ""}
+            defaultValue={state.values?.dateOfBirth ?? initial?.dateOfBirth ?? ""}
             aria-invalid={state.fieldErrors?.dateOfBirth ? true : undefined}
             className={`${state.fieldErrors?.dateOfBirth ? "border-status-cancelled" : ""} ${inputClasses}`}
           />
@@ -111,7 +130,7 @@ export function PatientForm({
           <select
             id="gender"
             name="gender"
-            defaultValue={initial?.gender ?? ""}
+            defaultValue={state.values?.gender ?? initial?.gender ?? ""}
             aria-invalid={state.fieldErrors?.gender ? true : undefined}
             className={`${state.fieldErrors?.gender ? "border-status-cancelled" : ""} ${inputClasses}`}
           >
@@ -138,7 +157,7 @@ export function PatientForm({
           name="phone"
           type="tel"
           autoComplete="tel"
-          defaultValue={initial?.phone ?? ""}
+          defaultValue={state.values?.phone ?? initial?.phone ?? ""}
           aria-invalid={state.fieldErrors?.phone ? true : undefined}
           placeholder="+251911402002"
           className={`${state.fieldErrors?.phone ? "border-status-cancelled" : ""} ${inputClasses}`}
@@ -154,7 +173,7 @@ export function PatientForm({
           id="address"
           name="address"
           rows={2}
-          defaultValue={initial?.address ?? ""}
+          defaultValue={state.values?.address ?? initial?.address ?? ""}
           aria-invalid={state.fieldErrors?.address ? true : undefined}
           placeholder="Sub-city, woreda, house number…"
           className={`${state.fieldErrors?.address ? "border-status-cancelled" : ""} mt-2 block w-full resize-y rounded-3xl border-2 border-gray-200 bg-surface px-4 py-3 text-sm text-gray-900 outline-none transition-all duration-200 placeholder:text-gray-400 focus:border-accent focus:bg-white focus:shadow-pop`}
@@ -170,7 +189,7 @@ export function PatientForm({
           id="emergencyContact"
           name="emergencyContact"
           autoComplete="off"
-          defaultValue={initial?.emergencyContact ?? ""}
+          defaultValue={state.values?.emergencyContact ?? initial?.emergencyContact ?? ""}
           aria-invalid={state.fieldErrors?.emergencyContact ? true : undefined}
           placeholder="Name and phone, e.g. Yonas Tesfaye +251911402003"
           className={`${state.fieldErrors?.emergencyContact ? "border-status-cancelled" : ""} ${inputClasses}`}
@@ -180,6 +199,8 @@ export function PatientForm({
 
       <button
         type="submit"
+        name="intent"
+        value={reviewing ? "confirm-distinct" : "save"}
         disabled={pending}
         className="w-full rounded-full bg-accent py-3.5 text-center font-display text-sm font-bold text-white shadow-pop transition-all hover:-translate-y-0.5 hover:bg-navy-light hover:shadow-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy disabled:cursor-not-allowed disabled:opacity-60 active:scale-[0.98] sm:w-auto sm:min-w-[160px]"
       >
@@ -188,7 +209,7 @@ export function PatientForm({
             ? "Registering…"
             : "Saving…"
           : mode === "create"
-            ? "Register patient"
+            ? reviewing ? "Confirm this is a different patient" : "Register patient"
             : "Save changes"}
       </button>
     </form>

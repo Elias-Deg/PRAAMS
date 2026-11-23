@@ -63,6 +63,15 @@ export const getGrantedMatrix = cache(
 
 export async function can(role: UserRole, permission: string): Promise<boolean> {
   if (permission === "staff.manage") return role === "administrator";
+  // Match the database's role ceiling: grants can narrow, never widen it.
+  const ceilings: Record<string, readonly UserRole[]> = {
+    "patients.create": ["receptionist", "administrator"],
+    "patients.edit": ROLES,
+    "records.add": ["healthcare_professional"],
+    "appointments.schedule": ["receptionist", "administrator"],
+    "reports.generate": ["administrator"],
+  };
+  if (!ceilings[permission]?.includes(role)) return false;
   const matrix = await getGrantedMatrix();
   return matrix[role].has(permission);
 }

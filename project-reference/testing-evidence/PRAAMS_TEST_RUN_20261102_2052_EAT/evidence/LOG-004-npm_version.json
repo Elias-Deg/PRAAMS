@@ -1,0 +1,15 @@
+{
+  "log": "LOG-004",
+  "name": "npm_version",
+  "command": [
+    "C:\\Users\\imkin\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\node\\bin\\node.exe",
+    "C:\\Program Files\\nodejs\\node_modules\\npm\\bin\\npm-cli.js",
+    "--version"
+  ],
+  "cwd": "C:\\Users\\imkin\\Desktop\\PRAAMS",
+  "start_eat": "2026-11-02T20:56:05.549532+03:00",
+  "end_eat": "2026-11-02T20:56:10.271623+03:00",
+  "exit_code": 0,
+  "stdout": "10.9.2\n",
+  "stderr": ""
+}

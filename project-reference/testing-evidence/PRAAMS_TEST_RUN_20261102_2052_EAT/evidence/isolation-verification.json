@@ -1,0 +1,72 @@
+{
+  "verified": true,
+  "timestamp_eat": "2026-11-02T21:27:54.194963+03:00",
+  "project_id": "praams-test-20261102-2052",
+  "api_url": "http://127.0.0.1:55421",
+  "database_container": "supabase_db_praams-test-20261102-2052",
+  "database_host_ports": {
+    "5432/tcp": [
+      {
+        "HostIp": "127.0.0.1",
+        "HostPort": "55422"
+      }
+    ]
+  },
+  "schema_and_empty_database": {
+    "database": "postgres",
+    "patients": 0,
+    "profiles": 0,
+    "auth_users": 0,
+    "medical_records": 0,
+    "appointments": 0,
+    "rls_tables": 7,
+    "migration_versions": [
+      "20260827000000",
+      "20260827000010",
+      "20260827000020",
+      "20260827000030",
+      "20260827000040"
+    ]
+  },
+  "remote_project_used": false,
+  "network": "praams-test-20261102-2052-net",
+  "keys_saved_privately": true,
+  "loopback_ports_verified": true,
+  "port_verification_utc": "2026-11-02T18:31:56.169Z",
+  "container_ports": [
+    {
+      "name": "/supabase_db_praams-test-20261102-2052",
+      "ports": {
+        "5432/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "55422"
+          }
+        ]
+      }
+    },
+    {
+      "name": "/supabase_kong_praams-test-20261102-2052",
+      "ports": {
+        "8000/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "55421"
+          }
+        ]
+      }
+    },
+    {
+      "name": "/supabase_auth_praams-test-20261102-2052",
+      "ports": {
+        "9999/tcp": null
+      }
+    },
+    {
+      "name": "/supabase_rest_praams-test-20261102-2052",
+      "ports": {
+        "3000/tcp": null
+      }
+    }
+  ]
+}

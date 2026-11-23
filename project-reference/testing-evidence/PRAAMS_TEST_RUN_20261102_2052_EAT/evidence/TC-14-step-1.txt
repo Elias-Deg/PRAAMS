@@ -1,0 +1,89 @@
+Skip to main content
+PRAAMS Clinic
+
+306
+
+Registered patients
+
+Dashboard
+Patients
+Appointments
+New patient
+Log out
+Dashboard
+306
+registered patients
+
+PRAAMS TEST RECEPTIONIST
+
+Receptionist
+
+PT
+
+APPOINTMENTS TODAY
+
+0
+
+BOOKED · NEXT 7 DAYS
+
+4
+
+NEW REGISTRATIONS · 7 DAYS
+
+306
+
+PATIENTS ON FILE
+
+306
+
+Today's schedule
+
+No appointments booked for today yet.
+
+Book an appointment
+New registrations
+PT
+
+PRAAMS TEST 2052 PERF 003
+
+P-0242 · 4m ago
+
+PT
+
+PRAAMS TEST 2052 PERF 000
+
+P-0239 · 4m ago
+
+PT
+
+PRAAMS TEST 2052 PERF 001
+
+P-0240 · 4m ago
+
+PT
+
+PRAAMS TEST 2052 PERF 002
+
+P-0241 · 4m ago
+
+PT
+
+PRAAMS TEST 2052 PERF 004
+
+P-0243 · 4m ago
+
+Front-desk shortcuts
+Register patient
+Book appointment
+Find a patient
+By status
+Completed
+0%
+Scheduled
+0%
+Cancelled
+0%
+No-show
+0%
+
+0 appointments in the window

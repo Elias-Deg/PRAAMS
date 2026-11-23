@@ -1,0 +1,16 @@
+﻿TC ID,Description,Steps Planned,Steps Executed,Passed,Failed,Blocked/Not Executed,Overall Test Case Status,Defect IDs,Notes
+TC-01,Login – Valid Credentials,4,4,4,0,0,PASS,—,UC-01. Supplemental security/validation evidence is recorded separately; case status includes the executed DB permission enforcement check for TC-04.
+TC-02,Login – Invalid Credentials and Account Lockout,3,3,3,0,0,PASS,—,UC-01. Supplemental security/validation evidence is recorded separately; case status includes the executed DB permission enforcement check for TC-04.
+TC-03,"Manage Staff Accounts , Create New Staff",4,4,4,0,0,PASS,—,UC-02. Supplemental security/validation evidence is recorded separately; case status includes the executed DB permission enforcement check for TC-04.
+TC-04,Configure Role-Based Access Permissions,3,3,2,1,0,FAIL,DEF-014,UC-03. Supplemental security/validation evidence is recorded separately; case status includes the executed DB permission enforcement check for TC-04.
+TC-05,Register New Patient which is including Duplicate Detection,4,4,3,1,0,FAIL,DEF-008,UC-04. Supplemental security/validation evidence is recorded separately; case status includes the executed DB permission enforcement check for TC-04.
+TC-06,Update Patient Information,3,3,3,0,0,PASS,—,UC-05. Supplemental security/validation evidence is recorded separately; case status includes the executed DB permission enforcement check for TC-04.
+TC-07,Search  Patient Record,5,5,5,0,0,PASS,—,UC-06. Supplemental security/validation evidence is recorded separately; case status includes the executed DB permission enforcement check for TC-04.
+TC-08,Add Medical Record Entry,4,4,4,0,0,PASS,—,UC-07. Supplemental security/validation evidence is recorded separately; case status includes the executed DB permission enforcement check for TC-04.
+TC-09,View Medical History,2,2,2,0,0,PASS,—,UC-08. Supplemental security/validation evidence is recorded separately; case status includes the executed DB permission enforcement check for TC-04.
+TC-10,Schedule Appointment including Double-Booking Prevention,4,4,4,0,0,PASS,—,UC-09. Supplemental security/validation evidence is recorded separately; case status includes the executed DB permission enforcement check for TC-04.
+TC-11,Reschedule or Cancel Appointment,4,4,4,0,0,PASS,—,UC-10. Supplemental security/validation evidence is recorded separately; case status includes the executed DB permission enforcement check for TC-04.
+TC-12,View Appointment Calendar,3,3,3,0,0,PASS,—,UC-11. Supplemental security/validation evidence is recorded separately; case status includes the executed DB permission enforcement check for TC-04.
+TC-13,Generate Administrative Report,3,3,3,0,0,PASS,—,UC-12. Supplemental security/validation evidence is recorded separately; case status includes the executed DB permission enforcement check for TC-04.
+TC-14,Unauthorized Access Attempt,3,3,1,2,0,FAIL,DEF-009; DEF-010,FR-03 / NFR-10 / Scenario 004 (no separate UC ID stated). Supplemental security/validation evidence is recorded separately; case status includes the executed DB permission enforcement check for TC-04.
+TC-15,Session Timeout After Inactivity,2,2,1,1,0,FAIL,DEF-011,FR-05 (no separate UC ID stated). Supplemental security/validation evidence is recorded separately; case status includes the executed DB permission enforcement check for TC-04.

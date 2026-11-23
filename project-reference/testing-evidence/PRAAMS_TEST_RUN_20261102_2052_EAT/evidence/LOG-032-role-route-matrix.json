@@ -1,0 +1,128 @@
+{
+  "timestamp_utc": "2026-11-02T19:03:54.197Z",
+  "log": "LOG-032",
+  "environment": "ENV-02 backed by ENV-03",
+  "method": "Actual direct URL navigation in fresh role-specific browser sessions; no database mutations",
+  "rows": [
+    {
+      "role": "ADMIN",
+      "requested_path": "/admin/staff",
+      "expected_allowed": true,
+      "final_url": "http://127.0.0.1:3300/admin/staff",
+      "status": "PASS",
+      "timestamp_utc": "2026-11-02T19:03:58.437Z"
+    },
+    {
+      "role": "ADMIN",
+      "requested_path": "/admin/reports",
+      "expected_allowed": true,
+      "final_url": "http://127.0.0.1:3300/admin/reports",
+      "status": "PASS",
+      "timestamp_utc": "2026-11-02T19:03:59.915Z"
+    },
+    {
+      "role": "ADMIN",
+      "requested_path": "/patients/new",
+      "expected_allowed": true,
+      "final_url": "http://127.0.0.1:3300/patients/new",
+      "status": "PASS",
+      "timestamp_utc": "2026-11-02T19:04:01.445Z"
+    },
+    {
+      "role": "ADMIN",
+      "requested_path": "/patients/445f1cc2-db5f-435e-80d2-4a9575172e6c/records/new",
+      "expected_allowed": false,
+      "final_url": "http://127.0.0.1:3300/dashboard",
+      "status": "PASS",
+      "timestamp_utc": "2026-11-02T19:04:03.503Z"
+    },
+    {
+      "role": "ADMIN",
+      "requested_path": "/appointments/new",
+      "expected_allowed": true,
+      "final_url": "http://127.0.0.1:3300/appointments/new",
+      "status": "PASS",
+      "timestamp_utc": "2026-11-02T19:04:04.809Z"
+    },
+    {
+      "role": "RECEPTIONIST",
+      "requested_path": "/admin/staff",
+      "expected_allowed": false,
+      "final_url": "http://127.0.0.1:3300/admin/staff",
+      "status": "FAIL",
+      "timestamp_utc": "2026-11-02T19:04:07.811Z"
+    },
+    {
+      "role": "RECEPTIONIST",
+      "requested_path": "/admin/reports",
+      "expected_allowed": false,
+      "final_url": "http://127.0.0.1:3300/dashboard",
+      "status": "PASS",
+      "timestamp_utc": "2026-11-02T19:04:10.057Z"
+    },
+    {
+      "role": "RECEPTIONIST",
+      "requested_path": "/patients/new",
+      "expected_allowed": true,
+      "final_url": "http://127.0.0.1:3300/patients/new",
+      "status": "PASS",
+      "timestamp_utc": "2026-11-02T19:04:11.149Z"
+    },
+    {
+      "role": "RECEPTIONIST",
+      "requested_path": "/patients/445f1cc2-db5f-435e-80d2-4a9575172e6c/records/new",
+      "expected_allowed": false,
+      "final_url": "http://127.0.0.1:3300/dashboard",
+      "status": "PASS",
+      "timestamp_utc": "2026-11-02T19:04:12.989Z"
+    },
+    {
+      "role": "RECEPTIONIST",
+      "requested_path": "/appointments/new",
+      "expected_allowed": true,
+      "final_url": "http://127.0.0.1:3300/appointments/new",
+      "status": "PASS",
+      "timestamp_utc": "2026-11-02T19:04:14.188Z"
+    },
+    {
+      "role": "HEALTHCARE_PROFESSIONAL",
+      "requested_path": "/admin/staff",
+      "expected_allowed": false,
+      "final_url": "http://127.0.0.1:3300/dashboard",
+      "status": "PASS",
+      "timestamp_utc": "2026-11-02T19:04:17.964Z"
+    },
+    {
+      "role": "HEALTHCARE_PROFESSIONAL",
+      "requested_path": "/admin/reports",
+      "expected_allowed": false,
+      "final_url": "http://127.0.0.1:3300/dashboard",
+      "status": "PASS",
+      "timestamp_utc": "2026-11-02T19:04:19.405Z"
+    },
+    {
+      "role": "HEALTHCARE_PROFESSIONAL",
+      "requested_path": "/patients/new",
+      "expected_allowed": false,
+      "final_url": "http://127.0.0.1:3300/dashboard",
+      "status": "PASS",
+      "timestamp_utc": "2026-11-02T19:04:20.982Z"
+    },
+    {
+      "role": "HEALTHCARE_PROFESSIONAL",
+      "requested_path": "/patients/445f1cc2-db5f-435e-80d2-4a9575172e6c/records/new",
+      "expected_allowed": true,
+      "final_url": "http://127.0.0.1:3300/patients/445f1cc2-db5f-435e-80d2-4a9575172e6c/records/new",
+      "status": "PASS",
+      "timestamp_utc": "2026-11-02T19:04:22.235Z"
+    },
+    {
+      "role": "HEALTHCARE_PROFESSIONAL",
+      "requested_path": "/appointments/new",
+      "expected_allowed": false,
+      "final_url": "http://127.0.0.1:3300/dashboard",
+      "status": "PASS",
+      "timestamp_utc": "2026-11-02T19:04:23.746Z"
+    }
+  ]
+}

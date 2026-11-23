@@ -1,0 +1,171 @@
+[
+  {
+    "id": "RLS-001",
+    "role": "healthcare_professional",
+    "expected": "Patient creation denied by database policy",
+    "status": "PASS",
+    "timestamp_utc": "2026-11-02T18:43:07.104Z",
+    "response": {
+      "status": 403,
+      "error": {
+        "code": "42501",
+        "message": "new row violates row-level security policy for table \"patients\""
+      },
+      "data": null
+    }
+  },
+  {
+    "id": "RLS-002",
+    "role": "receptionist",
+    "expected": "Medical creation denied by database policy",
+    "status": "PASS",
+    "timestamp_utc": "2026-11-02T18:43:07.164Z",
+    "response": {
+      "status": 403,
+      "error": {
+        "code": "42501",
+        "message": "new row violates row-level security policy for table \"medical_records\""
+      },
+      "data": null
+    }
+  },
+  {
+    "id": "RLS-003",
+    "role": "healthcare_professional",
+    "expected": "Appointment creation denied by database policy",
+    "status": "PASS",
+    "timestamp_utc": "2026-11-02T18:43:07.185Z",
+    "response": {
+      "status": 403,
+      "error": {
+        "code": "42501",
+        "message": "new row violates row-level security policy for table \"appointments\""
+      },
+      "data": null
+    }
+  },
+  {
+    "id": "RLS-004",
+    "role": "receptionist",
+    "expected": "Self role escalation denied; profile remains receptionist",
+    "status": "PASS",
+    "timestamp_utc": "2026-11-02T18:43:07.224Z",
+    "response": {
+      "status": 200,
+      "error": null,
+      "data": []
+    },
+    "persisted_role": "receptionist"
+  },
+  {
+    "id": "RLS-005",
+    "role": "healthcare_professional",
+    "expected": "Existing medical entry remains immutable",
+    "status": "PASS",
+    "timestamp_utc": "2026-11-02T18:43:07.282Z",
+    "response": {
+      "status": 200,
+      "error": null,
+      "data": []
+    },
+    "persisted_unchanged": true
+  },
+  {
+    "id": "CONCURRENCY-001",
+    "timestamp_utc": "2026-11-02T18:43:07.677Z",
+    "end_utc": "2026-11-02T18:43:07.788Z",
+    "role": "two independent authenticated receptionist sessions",
+    "expected": "Exactly one scheduled appointment at identical professional/start",
+    "status": "PASS",
+    "responses": [
+      {
+        "status": 201,
+        "error": null,
+        "data": [
+          {
+            "id": "62dc416d-ea4f-4826-b7ba-eefec7ec8ad8"
+          }
+        ]
+      },
+      {
+        "status": 409,
+        "error": {
+          "code": "23505",
+          "message": "duplicate key value violates unique constraint \"appointments_one_active_per_slot\""
+        },
+        "data": null
+      }
+    ],
+    "persisted_rows": [
+      {
+        "id": "62dc416d-ea4f-4826-b7ba-eefec7ec8ad8",
+        "date_time": "2026-11-06T06:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "CONCURRENCY-002",
+    "role": "receptionist",
+    "expected": "Reject 15-minute overlapping start for same professional",
+    "status": "FAIL",
+    "timestamp_utc": "2026-11-02T18:43:07.859Z",
+    "response": {
+      "status": 201,
+      "error": null,
+      "data": [
+        {
+          "id": "b88274bb-fab0-423e-bc53-9bb7e4ee6167",
+          "date_time": "2026-11-06T06:15:00+00:00"
+        }
+      ]
+    },
+    "scope": "Supplemental direct database integrity test; exact-start conflict test is separate",
+    "defect": "DEF-012"
+  },
+  {
+    "id": "RLS-SLOT-001",
+    "role": "receptionist",
+    "expected": "Reject Sunday, off-hours, unaligned booking",
+    "status": "FAIL",
+    "timestamp_utc": "2026-11-02T18:43:07.901Z",
+    "response": {
+      "status": 201,
+      "error": null,
+      "data": [
+        {
+          "id": "dc63dd1c-628d-486d-8169-61172a95d400",
+          "date_time": "2026-11-08T00:07:00+00:00"
+        }
+      ]
+    },
+    "scope": "Supplemental direct database integrity test; schema-only evidence separately UNIT-010",
+    "defect": "DEF-001"
+  },
+  {
+    "id": "RLS-SIGNUP-001",
+    "timestamp_utc": "2026-11-02T18:43:08.236Z",
+    "expected": "Untrusted signup cannot self-assign administrator or read admin audit data",
+    "status": "FAIL",
+    "profile": {
+      "id": "d4649a44-4af8-4b8d-a32d-b1fca14b0dd0",
+      "role": "administrator"
+    },
+    "role_scoped_audit_status": 200,
+    "role_scoped_audit_rows": [
+      {
+        "id": "bd4d45fa-5bb0-4145-8a4f-e15d2c3228d5",
+        "action": "CREATE_STAFF"
+      },
+      {
+        "id": "121e3fb8-8488-4af7-9b89-81c388e22206",
+        "action": "UPDATE_ROLE_PERMISSION role=receptionist permission=patients.create enabled=false"
+      },
+      {
+        "id": "1978f87b-e8df-4b41-a4ea-816709cd139f",
+        "action": "UPDATE_ROLE_PERMISSION role=receptionist permission=patients.create enabled=true"
+      }
+    ],
+    "defect": "DEF-013",
+    "scope": "Synthetic local anon signup claiming metadata role; no service role used to make the signup or read audit rows"
+  }
+]

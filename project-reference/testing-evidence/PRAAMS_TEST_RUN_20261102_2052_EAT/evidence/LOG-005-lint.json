@@ -1,0 +1,18 @@
+{
+  "log": "LOG-005",
+  "name": "lint",
+  "command": [
+    "C:\\Users\\imkin\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\node\\bin\\node.exe",
+    "C:\\Program Files\\nodejs\\node_modules\\npm\\bin\\npm-cli.js",
+    "run",
+    "lint",
+    "--",
+    "--no-cache"
+  ],
+  "cwd": "C:\\Users\\imkin\\Desktop\\PRAAMS",
+  "start_eat": "2026-11-02T20:56:10.276091+03:00",
+  "end_eat": "2026-11-02T20:57:54.570342+03:00",
+  "exit_code": 0,
+  "stdout": "\n> praams@0.1.0 lint\n> eslint --no-cache\n\n",
+  "stderr": ""
+}

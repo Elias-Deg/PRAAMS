@@ -48,10 +48,12 @@ export const PatientUpdateSchema = PatientFieldsSchema;
 export const PatientIdSchema = z.uuid({ error: "Invalid patient reference." });
 
 export interface PatientActionState {
-  status: "idle" | "field-error" | "failed" | "saved";
+  status: "idle" | "field-error" | "failed" | "saved" | "duplicate-review";
   values?: Record<string, string>;
   fieldErrors?: Record<string, string>;
   message?: string;
+  reviewToken?: string;
+  duplicates?: { id: string; patient_code: string; full_name: string }[];
 }
 
 /** Clinical entry form (UC-07). */

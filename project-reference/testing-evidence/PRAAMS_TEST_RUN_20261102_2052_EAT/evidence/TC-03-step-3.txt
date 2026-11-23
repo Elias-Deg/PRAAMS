@@ -1,0 +1,49 @@
+Skip to main content
+PRAAMS Clinic
+
+3
+
+Registered patients
+
+Dashboard
+Patients
+Appointments
+Staff
+Permissions
+Reports
+New patient
+Log out
+3
+registered patients
+
+PRAAMS TEST ADMIN
+
+Administrator
+
+PT
+Manage staff accounts
+
+4 accounts · create, update, deactivate or remove team access (UC-02).
+
++ New account
+
+Account created. Hand over the temporary password securely.
+
+×
+NAME	ROLE	EMAIL	PHONE	STATUS	ACTIONS
+
+PT
+PRAAMS TEST ADMIN(you)
+	Administrator	praams-test-20261102-2052-admin@example.invalid	—	Active	EditDeactivateDelete
+
+PT
+PRAAMS TEST Extra Professional
+	Healthcare Professional	praams-test-2052-extra@example.invalid	+251900002098	Active	EditDeactivateDelete
+
+PT
+PRAAMS TEST HEALTHCARE_PROFESSIONAL
+	Healthcare Professional	praams-test-20261102-2052-healthcare_professional@example.invalid	—	Active	EditDeactivateDelete
+
+PT
+PRAAMS TEST RECEPTIONIST
+	Receptionist	praams-test-20261102-2052-receptionist@example.invalid	—	Active	EditDeactivateDelete

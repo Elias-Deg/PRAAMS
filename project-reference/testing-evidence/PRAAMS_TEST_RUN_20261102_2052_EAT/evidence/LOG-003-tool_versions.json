@@ -1,0 +1,14 @@
+{
+  "log": "LOG-003",
+  "name": "tool_versions",
+  "command": [
+    "C:\\Users\\imkin\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\node\\bin\\node.exe",
+    "--version"
+  ],
+  "cwd": "C:\\Users\\imkin\\Desktop\\PRAAMS",
+  "start_eat": "2026-11-02T20:56:05.423202+03:00",
+  "end_eat": "2026-11-02T20:56:05.545497+03:00",
+  "exit_code": 0,
+  "stdout": "v24.22.1\n",
+  "stderr": ""
+}

@@ -1,0 +1,40 @@
+[
+  {
+    "tc": "TC-07",
+    "number": "5",
+    "start_utc": "2026-11-02T18:48:22.167Z",
+    "end_utc": "2026-11-02T18:48:25.346Z",
+    "duration_ms": 3179,
+    "url": "http://127.0.0.1:3300/patients/03bef45a-bfa1-48bb-9159-2753488a33c2",
+    "environment": "ENV-02",
+    "log": "LOG-020",
+    "method": "Playwright / installed Edge; real isolated local Next.js and Supabase",
+    "evidence": [
+      "evidence/TC-07-step-5.txt",
+      "evidence/TC-07-step-5.png"
+    ],
+    "actual": "Selected displayed-ID search result; waited until patient ID and full record were visible. Measured 568.3 ms on the local production build; one original-case trial, separate five-trial expanded-data timings also retained.",
+    "retrieval_ms": 568.2870999999996,
+    "retest_reason": "Initial probe measured only click completion before detail rendering; its assertion failed while the page was loading. This recheck measures visible record completion.",
+    "defect": null,
+    "status": "PASS"
+  },
+  {
+    "tc": "TC-08",
+    "number": "1",
+    "start_utc": "2026-11-02T18:48:28.506Z",
+    "end_utc": "2026-11-02T18:48:32.406Z",
+    "duration_ms": 3900,
+    "url": "http://127.0.0.1:3300/patients/445f1cc2-db5f-435e-80d2-4a9575172e6c/records/new",
+    "environment": "ENV-02",
+    "log": "LOG-020",
+    "method": "Playwright / installed Edge; real isolated local Next.js and Supabase",
+    "evidence": [
+      "evidence/TC-08-step-1.txt",
+      "evidence/TC-08-step-1.png"
+    ],
+    "actual": "Selected Add medical entry link; after route loading, visit-date/diagnosis/notes form was visible. No additional entry was saved.",
+    "retest_reason": "Initial presentation assertion ran before route loading finished; subsequent original steps had saved and verified the medical entry.",
+    "status": "PASS"
+  }
+]

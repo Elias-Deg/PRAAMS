@@ -1,0 +1,8 @@
+COMMAND: C:\Users\imkin\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin\node.exe "C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js" --version
+START: 2026-11-02T20:56:05.549532+03:00
+END: 2026-11-02T20:56:10.271623+03:00
+EXIT: 0
+STDOUT
+10.9.2
+
+STDERR

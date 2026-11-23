@@ -1,0 +1,56 @@
+Skip to main content
+PRAAMS Clinic
+
+6
+
+Registered patients
+
+Dashboard
+Patients
+Appointments
+New patient
+Log out
+6
+registered patients
+
+PRAAMS TEST RECEPTIONIST
+
+Receptionist
+
+PT
+← Back to calendar
+Schedule appointment
+
+Booking as PRAAMS TEST RECEPTIONIST. Slots update live; if someone books the same slot first, the system will tell you before anything is saved (FR-15).
+
+That slot was just taken. Please pick a different time (FR-15 conflict handling).
+Patient
+PRAAMS TEST 2052 Fixture 2 (P-0233)
+Change
+Healthcare professional
+Choose…
+PRAAMS TEST Extra Professional
+PRAAMS TEST HEALTHCARE_PROFESSIONAL
+Date
+AVAILABLE TIME SLOTS
+09:00
+09:30
+10:00
+10:30
+11:00
+11:30
+12:00
+12:30
+13:00
+13:30
+14:00
+14:30
+15:00
+15:30
+16:00
+16:30
+
+16 of 16 slots free · 30-minute visits · 09:00–17:00
+
+Reason for visit (optional)
+Confirm booking

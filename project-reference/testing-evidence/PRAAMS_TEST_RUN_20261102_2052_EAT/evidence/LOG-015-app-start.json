@@ -1,0 +1,9 @@
+{
+  "pid": 32212,
+  "timestamp_eat": "2026-11-02T21:37:14.531988+03:00",
+  "url": "http://127.0.0.1:3300",
+  "supabase_url": "http://127.0.0.1:55421",
+  "cloud_env_copied": false,
+  "source_copy": "isolated-app",
+  "mode": "production"
+}

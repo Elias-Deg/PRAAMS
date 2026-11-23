@@ -1,0 +1,177 @@
+{
+  "log": "LOG-026",
+  "timestamp_utc": "2026-11-02T18:43:09.792Z",
+  "synthetic_only": true,
+  "trials": [
+    {
+      "operation": "search",
+      "trial": 1,
+      "duration_ms": 2579.6868000000004,
+      "http_status": 200,
+      "url": "http://127.0.0.1:3300/patients?q=PRAAMS%20TEST%202052%20PERF",
+      "patient_links": 32,
+      "text_length": 2850,
+      "timestamp_utc": "2026-11-02T18:43:18.387Z"
+    },
+    {
+      "operation": "search",
+      "trial": 2,
+      "duration_ms": 2572.8989,
+      "http_status": 200,
+      "url": "http://127.0.0.1:3300/patients?q=PRAAMS%20TEST%202052%20PERF",
+      "patient_links": 32,
+      "text_length": 2850,
+      "timestamp_utc": "2026-11-02T18:43:20.974Z"
+    },
+    {
+      "operation": "search",
+      "trial": 3,
+      "duration_ms": 2286.6483000000007,
+      "http_status": 200,
+      "url": "http://127.0.0.1:3300/patients?q=PRAAMS%20TEST%202052%20PERF",
+      "patient_links": 32,
+      "text_length": 2850,
+      "timestamp_utc": "2026-11-02T18:43:23.272Z"
+    },
+    {
+      "operation": "search",
+      "trial": 4,
+      "duration_ms": 3751.8760999999995,
+      "http_status": 200,
+      "url": "http://127.0.0.1:3300/patients?q=PRAAMS%20TEST%202052%20PERF",
+      "patient_links": 32,
+      "text_length": 2850,
+      "timestamp_utc": "2026-11-02T18:43:27.032Z"
+    },
+    {
+      "operation": "search",
+      "trial": 5,
+      "duration_ms": 3277.5865000000013,
+      "http_status": 200,
+      "url": "http://127.0.0.1:3300/patients?q=PRAAMS%20TEST%202052%20PERF",
+      "patient_links": 32,
+      "text_length": 2850,
+      "timestamp_utc": "2026-11-02T18:43:30.321Z"
+    },
+    {
+      "operation": "detail",
+      "trial": 1,
+      "duration_ms": 2178.0990999999995,
+      "http_status": 200,
+      "url": "http://127.0.0.1:3300/patients/2af5ca27-9035-4d07-987f-3fa57c245ff1",
+      "patient_links": 2,
+      "text_length": 574,
+      "timestamp_utc": "2026-11-02T18:43:35.103Z"
+    },
+    {
+      "operation": "detail",
+      "trial": 2,
+      "duration_ms": 1651.8934999999983,
+      "http_status": 200,
+      "url": "http://127.0.0.1:3300/patients/2af5ca27-9035-4d07-987f-3fa57c245ff1",
+      "patient_links": 2,
+      "text_length": 574,
+      "timestamp_utc": "2026-11-02T18:43:36.763Z"
+    },
+    {
+      "operation": "detail",
+      "trial": 3,
+      "duration_ms": 2008.917300000001,
+      "http_status": 200,
+      "url": "http://127.0.0.1:3300/patients/2af5ca27-9035-4d07-987f-3fa57c245ff1",
+      "patient_links": 2,
+      "text_length": 574,
+      "timestamp_utc": "2026-11-02T18:43:38.782Z"
+    },
+    {
+      "operation": "detail",
+      "trial": 4,
+      "duration_ms": 2666.725400000003,
+      "http_status": 200,
+      "url": "http://127.0.0.1:3300/patients/2af5ca27-9035-4d07-987f-3fa57c245ff1",
+      "patient_links": 2,
+      "text_length": 574,
+      "timestamp_utc": "2026-11-02T18:43:41.465Z"
+    },
+    {
+      "operation": "detail",
+      "trial": 5,
+      "duration_ms": 2031.8989999999976,
+      "http_status": 200,
+      "url": "http://127.0.0.1:3300/patients/2af5ca27-9035-4d07-987f-3fa57c245ff1",
+      "patient_links": 2,
+      "text_length": 574,
+      "timestamp_utc": "2026-11-02T18:43:43.507Z"
+    },
+    {
+      "operation": "calendar",
+      "trial": 1,
+      "duration_ms": 5177.533499999998,
+      "http_status": 200,
+      "url": "http://127.0.0.1:3300/appointments?date=2026-12-01&view=month",
+      "patient_links": 1,
+      "text_length": 1011,
+      "timestamp_utc": "2026-11-02T18:43:52.146Z"
+    },
+    {
+      "operation": "calendar",
+      "trial": 2,
+      "duration_ms": 13547.2532,
+      "http_status": 200,
+      "url": "http://127.0.0.1:3300/appointments?date=2026-12-01&view=month",
+      "patient_links": 1,
+      "text_length": 1011,
+      "timestamp_utc": "2026-11-02T18:44:05.718Z"
+    },
+    {
+      "operation": "calendar",
+      "trial": 3,
+      "duration_ms": 11208.739100000006,
+      "http_status": 200,
+      "url": "http://127.0.0.1:3300/appointments?date=2026-12-01&view=month",
+      "patient_links": 1,
+      "text_length": 1011,
+      "timestamp_utc": "2026-11-02T18:44:16.938Z"
+    },
+    {
+      "operation": "calendar",
+      "trial": 4,
+      "duration_ms": 6801.185400000002,
+      "http_status": 200,
+      "url": "http://127.0.0.1:3300/appointments?date=2026-12-01&view=month",
+      "patient_links": 1,
+      "text_length": 1011,
+      "timestamp_utc": "2026-11-02T18:44:23.749Z"
+    },
+    {
+      "operation": "calendar",
+      "trial": 5,
+      "duration_ms": 2832.770199999999,
+      "http_status": 200,
+      "url": "http://127.0.0.1:3300/appointments?date=2026-12-01&view=month",
+      "patient_links": 1,
+      "text_length": 1011,
+      "timestamp_utc": "2026-11-02T18:44:26.594Z"
+    }
+  ],
+  "recovery": [],
+  "before_counts": {
+    "patients": 6,
+    "appointments": 5,
+    "medical_records": 3,
+    "profiles": 5,
+    "audit_logs": 9
+  },
+  "expanded_created": {
+    "patients": 300,
+    "appointments": 300
+  },
+  "dataset_counts": {
+    "patients": 306,
+    "appointments": 305,
+    "medical_records": 3,
+    "profiles": 5,
+    "audit_logs": 9
+  },
+  "harness_error": "Error: locator.click: Error: strict mode violation: locator('form button[type=submit]') resolved to 3 elements:"
+}

@@ -3,6 +3,8 @@
 import { redirect } from "next/navigation";
 
 import { LOCKOUT_MAX_ATTEMPTS } from "@/lib/constants";
+import { writeAuthenticationAudit } from "@/lib/audit";
+import { endSession, getSessionIdentity } from "@/lib/auth/activity";
 import { createSupabaseAdminClient } from "@/lib/supabase/admin";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
 import { formatLockoutUntil, LoginActionState, LoginFormSchema } from "@/lib/validation/auth";
@@ -39,6 +41,7 @@ export async function signIn(
   // Auth request; it is never logged or echoed back (NFR-03).
 
   const admin = createSupabaseAdminClient();
+  const { data: attemptedAccount } = await admin.from("profiles").select("id").eq("email", email).maybeSingle();
 
   // 1. Honor an active lockout before touching Auth (UC-01).
   const { data: lockedUntil, error: lockErr } = await admin.rpc("is_login_locked", {
@@ -46,6 +49,7 @@ export async function signIn(
   });
   if (lockErr) return fallbackUnexpected();
   if (lockedUntil) {
+    await writeAuthenticationAudit("LOGIN_LOCKED", null, attemptedAccount?.id ?? null);
     return {
       status: "locked",
       values: { email },
@@ -65,6 +69,7 @@ export async function signIn(
       p_email: email,
     });
     if (throttleErr) return fallbackUnexpected();
+    await writeAuthenticationAudit(newLockUntil ? "LOGIN_LOCKED" : "LOGIN_FAILED", null, attemptedAccount?.id ?? null);
 
     if (newLockUntil) {
       return {
@@ -89,13 +94,15 @@ export async function signIn(
   const userId = userData.user?.id;
   if (!userId) return fallbackUnexpected();
 
-  const { data: profile } = await supabase
+  // A new session has no database access until the server registers it below.
+  const { data: profile } = await admin
     .from("profiles")
     .select("status")
     .eq("id", userId)
     .maybeSingle();
 
   if (!profile || profile.status !== "active") {
+    await writeAuthenticationAudit("INACTIVE_LOGIN_DENIED", profile ? userId : null, profile ? userId : null);
     await supabase.auth.signOut();
     return {
       status: "rejected",
@@ -104,13 +111,32 @@ export async function signIn(
     };
   }
 
-  // Session cookies were set by step 2's successful auth exchange.
+  const identity = await getSessionIdentity(supabase);
+  if (!identity) { await supabase.auth.signOut({ scope: "local" }); return fallbackUnexpected(); }
+  const { data: started, error: startError } = await admin.rpc("start_staff_session", {
+    p_user_id: identity.userId, p_session_id: identity.sessionId,
+  });
+  if (startError || started !== true) {
+    await supabase.auth.signOut({ scope: "local" });
+    return fallbackUnexpected();
+  }
+  try {
+    await writeAuthenticationAudit("LOGIN_SUCCESS", userId, userId);
+  } catch {
+    await endSession(identity);
+    await supabase.auth.signOut({ scope: "local" });
+    return fallbackUnexpected();
+  }
+
+  // Auth cookies and server-owned inactivity state now identify the same session.
   redirect("/dashboard");
 }
 
 /** Signs the operator out of Supabase Auth and returns to the login screen. */
 export async function signOut(): Promise<void> {
   const supabase = await createSupabaseServerClient();
+  const identity = await getSessionIdentity(supabase);
+  if (identity) await endSession(identity);
   await supabase.auth.signOut();
   redirect("/login");
 }

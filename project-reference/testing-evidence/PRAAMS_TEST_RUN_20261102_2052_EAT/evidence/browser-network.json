@@ -1,0 +1,722 @@
+[
+  {
+    "timestamp": "2026-11-02T18:48:19.576Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/login",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:19.751Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/media/47fe1b7cd6e6ed85-s.p.3bh2vc0w-r-ll.woff2",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:19.816Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/0-fo0mfl-wkfq.css",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:19.817Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/2zp-4v5g37__t.css",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:19.819Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/media/83afe278b6a6bb3c-s.p.2bn3s6zvc0dyp.woff2",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:19.829Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/310vm2bl3xxpt.js",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:19.833Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/media/e2334d715941921e-s.p.3o_v2fun1jzxk.woff2",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:19.833Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/media/8e6fa89aa22d24ec-s.p.2o7m9ogm38dql.woff2",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:19.834Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/media/a218039a3287bcfd-s.p.43zbiuwnnoiok.woff2",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:19.840Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/19mx3mg6lkumu.js",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:19.918Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/0ay527mnq1105.js",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:19.920Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/2bub_m4veo3fm.js",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:19.925Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/turbopack-293xyav0jen7x.js",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:19.928Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/1hpqx-7fbbe8w.js",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:19.931Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/26wywa_iy5hwu.js",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:19.932Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/1gn11gwpblpr6.js",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:19.946Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/3byuobrkyz9bj.js",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:20.194Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/favicon.ico",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:21.896Z",
+    "method": "POST",
+    "url": "http://127.0.0.1:3300/login",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:21.939Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/1ydawx349kglp.js",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:22.372Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/favicon.ico",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:22.482Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/patients",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:22.504Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/appointments/new",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:22.513Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/patients/new",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:22.528Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/appointments",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:22.737Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/patients/63c5c164-816c-4ea5-b09e-5f0ace84d071",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:22.745Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/patients/a5bf60e4-b180-4e96-8a1d-98b3b5fce348",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:22.774Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/patients/7d716c04-9b59-4600-bb28-042385758b70",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:22.783Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/patients/da252929-e939-4aed-a94e-50e51965e6f3",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:22.787Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/patients",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:22.954Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/media/47fe1b7cd6e6ed85-s.p.3bh2vc0w-r-ll.woff2",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:22.996Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/media/83afe278b6a6bb3c-s.p.2bn3s6zvc0dyp.woff2",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:22.999Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/media/8e6fa89aa22d24ec-s.p.2o7m9ogm38dql.woff2",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:23.005Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/media/a218039a3287bcfd-s.p.43zbiuwnnoiok.woff2",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:23.012Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/media/e2334d715941921e-s.p.3o_v2fun1jzxk.woff2",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:23.028Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/0-fo0mfl-wkfq.css",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:23.029Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/2zp-4v5g37__t.css",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:23.131Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/310vm2bl3xxpt.js",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:23.136Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/19mx3mg6lkumu.js",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:23.136Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/0ay527mnq1105.js",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:23.137Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/2bub_m4veo3fm.js",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:23.139Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/turbopack-293xyav0jen7x.js",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:23.140Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/1gn11gwpblpr6.js",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:23.140Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/1ydawx349kglp.js",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:23.144Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/1hpqx-7fbbe8w.js",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:23.144Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/3byuobrkyz9bj.js",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:23.248Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/favicon.ico",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:23.495Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/dashboard",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:23.497Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/appointments",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:23.499Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/patients",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:23.500Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/patients/new",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:23.692Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/dashboard",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:23.714Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/appointments",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:23.722Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/patients/new",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:23.766Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/patients/03bef45a-bfa1-48bb-9159-2753488a33c2",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:23.943Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/patients/03bef45a-bfa1-48bb-9159-2753488a33c2",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:24.732Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/favicon.ico",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:24.771Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/patients/03bef45a-bfa1-48bb-9159-2753488a33c2",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:24.909Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/2d_0__syzgek8.js",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:25.127Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/appointments/new",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:25.146Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/patients/03bef45a-bfa1-48bb-9159-2753488a33c2/edit",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:25.880Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/appointments/new",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:25.891Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/patients/03bef45a-bfa1-48bb-9159-2753488a33c2/edit",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:26.034Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/appointments/new",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:26.147Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/login",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:26.313Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/media/47fe1b7cd6e6ed85-s.p.3bh2vc0w-r-ll.woff2",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:26.441Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/0-fo0mfl-wkfq.css",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:26.448Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/2zp-4v5g37__t.css",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:26.456Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/310vm2bl3xxpt.js",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:26.461Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/media/83afe278b6a6bb3c-s.p.2bn3s6zvc0dyp.woff2",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:26.593Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/media/8e6fa89aa22d24ec-s.p.2o7m9ogm38dql.woff2",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:26.597Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/media/a218039a3287bcfd-s.p.43zbiuwnnoiok.woff2",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:26.598Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/media/e2334d715941921e-s.p.3o_v2fun1jzxk.woff2",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:26.603Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/19mx3mg6lkumu.js",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:26.604Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/turbopack-293xyav0jen7x.js",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:26.604Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/1hpqx-7fbbe8w.js",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:26.609Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/1gn11gwpblpr6.js",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:26.609Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/0ay527mnq1105.js",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:26.609Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/2bub_m4veo3fm.js",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:26.610Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/26wywa_iy5hwu.js",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:26.610Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/3byuobrkyz9bj.js",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:26.990Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/favicon.ico",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:28.295Z",
+    "method": "POST",
+    "url": "http://127.0.0.1:3300/login",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:28.361Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/1ydawx349kglp.js",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:28.730Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/favicon.ico",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:28.823Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/patients",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:28.830Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/appointments",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:28.838Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/patients/445f1cc2-db5f-435e-80d2-4a9575172e6c",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:28.979Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/media/47fe1b7cd6e6ed85-s.p.3bh2vc0w-r-ll.woff2",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:29.027Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/media/83afe278b6a6bb3c-s.p.2bn3s6zvc0dyp.woff2",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:29.035Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/media/8e6fa89aa22d24ec-s.p.2o7m9ogm38dql.woff2",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:29.040Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/media/a218039a3287bcfd-s.p.43zbiuwnnoiok.woff2",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:29.041Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/media/e2334d715941921e-s.p.3o_v2fun1jzxk.woff2",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:29.054Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/0-fo0mfl-wkfq.css",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:29.087Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/2zp-4v5g37__t.css",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:29.164Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/310vm2bl3xxpt.js",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:29.170Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/19mx3mg6lkumu.js",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:29.170Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/0ay527mnq1105.js",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:29.173Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/2bub_m4veo3fm.js",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:29.174Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/turbopack-293xyav0jen7x.js",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:29.180Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/1ydawx349kglp.js",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:29.180Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/1gn11gwpblpr6.js",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:29.181Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/2d_0__syzgek8.js",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:29.181Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/1hpqx-7fbbe8w.js",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:29.181Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/3byuobrkyz9bj.js",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:29.296Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/favicon.ico",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:29.365Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/dashboard",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:29.384Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/appointments",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:29.405Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/patients",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:29.563Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/dashboard",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:29.565Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/appointments",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:29.566Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/patients",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:29.652Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/patients/445f1cc2-db5f-435e-80d2-4a9575172e6c/edit",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:29.674Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/patients/445f1cc2-db5f-435e-80d2-4a9575172e6c/records/new",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:29.767Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/patients/445f1cc2-db5f-435e-80d2-4a9575172e6c/records/new",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:29.780Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/patients/445f1cc2-db5f-435e-80d2-4a9575172e6c/edit",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:31.704Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/favicon.ico",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:31.726Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/patients/445f1cc2-db5f-435e-80d2-4a9575172e6c/records/new",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:31.824Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/_next/static/chunks/0b6t7uzrda7xp.js",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-11-02T18:48:31.960Z",
+    "method": "GET",
+    "url": "http://127.0.0.1:3300/patients/445f1cc2-db5f-435e-80d2-4a9575172e6c",
+    "status": 200
+  }
+]

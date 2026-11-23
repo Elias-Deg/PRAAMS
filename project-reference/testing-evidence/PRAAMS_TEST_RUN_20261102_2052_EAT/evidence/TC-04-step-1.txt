@@ -1,0 +1,86 @@
+Skip to main content
+PRAAMS Clinic
+
+3
+
+Registered patients
+
+Dashboard
+Patients
+Appointments
+Staff
+Permissions
+Reports
+New patient
+Log out
+3
+registered patients
+
+PRAAMS TEST ADMIN
+
+Administrator
+
+PT
+Role-based access permissions
+
+Configure which capabilities each role holds (UC-03). Toggles can only narrow what the database's Row Level Security baseline already permits — they can never widen access beyond it (NFR-09 least privilege).
+
+Receptionist
+
+Front desk · registration & scheduling
+
+Register new patients
+Granted
+Edit patient information
+Granted
+Add medical record entries
+Denied
+Schedule / cancel appointments
+Granted
+Generate administrative reports
+Denied
+Manage staff accounts
+
+Built-in rule — not toggleable
+
+—
+Healthcare Professional
+
+Clinical care · records & history
+
+Register new patients
+Denied
+Edit patient information
+Granted
+Add medical record entries
+Granted
+Schedule / cancel appointments
+Denied
+Generate administrative reports
+Denied
+Manage staff accounts
+
+Built-in rule — not toggleable
+
+—
+Administrator
+
+Administration · accounts, settings, reports
+
+Register new patients
+Granted
+Edit patient information
+Granted
+Add medical record entries
+Denied
+Schedule / cancel appointments
+Granted
+Generate administrative reports
+Granted
+Manage staff accounts
+
+Built-in rule — not toggleable
+
+Always on
+
+Signed in as PRAAMS TEST ADMIN. Every toggle here is written to the audit trail, and grants take effect immediately across all admin screens and server actions. Need staff changes instead? Head to Manage staff accounts.

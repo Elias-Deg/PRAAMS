@@ -1,0 +1,37 @@
+Skip to main content
+PRAAMS Clinic
+
+6
+
+Registered patients
+
+Dashboard
+Patients
+Appointments
+New patient
+Log out
+6
+registered patients
+
+PRAAMS TEST RECEPTIONIST
+
+Receptionist
+
+PT
+← Back to calendar
+Schedule appointment
+
+Booking as PRAAMS TEST RECEPTIONIST. Slots update live; if someone books the same slot first, the system will tell you before anything is saved (FR-15).
+
+Patient
+PRAAMS TEST 2052 RegisteredP-0236
+Change
+Healthcare professional
+Choose…
+PRAAMS TEST Extra Professional
+PRAAMS TEST HEALTHCARE_PROFESSIONAL
+Date
+Reason for visit (optional)
+Confirm booking
+
+Choose a free slot to enable booking.

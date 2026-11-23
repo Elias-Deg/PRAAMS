@@ -1,0 +1,6 @@
+tools/
+isolated-app/
+local-supabase/
+secrets/
+evidence/npm-cache/
+*.zip

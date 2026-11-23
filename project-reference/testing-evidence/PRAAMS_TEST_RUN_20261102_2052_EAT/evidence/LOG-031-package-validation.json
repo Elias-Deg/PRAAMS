@@ -1,0 +1,13 @@
+{
+  "timestamp_eat": "2026-11-02T22:10:25.984467+03:00",
+  "original_case_summaries": 15,
+  "original_step_rows": 51,
+  "exact_original_step_and_expected_text": true,
+  "unique_step_keys": true,
+  "all_row_artifacts_resolve": true,
+  "all_manifest_hashes_match": true,
+  "zip_crc_and_content_hashes_match": true,
+  "secret_value_scan_passed": true,
+  "source_documents_and_existing_env_unchanged": true,
+  "real_idle_steps_completed": true
+}

@@ -1,0 +1,12 @@
+{
+  "log": "LOG-020",
+  "command": [
+    "C:\\Users\\imkin\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\node\\bin\\node.exe",
+    "C:\\Users\\imkin\\Documents\\ChatGPT\\PRAAMS \u2014 Senior Project\\testing-evidence\\PRAAMS_TEST_RUN_20261102_2052_EAT\\evidence\\browser_cases.cjs"
+  ],
+  "start_eat": "2026-11-02T21:38:40.844199+03:00",
+  "end_eat": "2026-11-02T21:43:05.835576+03:00",
+  "exit_code": 0,
+  "stdout": "TC-01/1 PASS\nTC-01/2 PASS\nTC-01/3 FAIL\nTC-01/4 FAIL\nTC-02/1 PASS\nTC-02/2 PASS\nTC-02/3 PASS\nTC-03/1 FAIL\nTC-03/2 PASS\nTC-03/3 PASS\nTC-03/4 PASS\nTC-04/1 PASS\nTC-04/2 PASS\nTC-04/3 PASS\nTC-05/1 PASS\nTC-05/2 PASS\nTC-05/3 FAIL\nTC-05/4 PASS\nTC-06/1 PASS\nTC-06/2 PASS\nTC-06/3 PASS\nTC-07/1 PASS\nTC-07/2 PASS\nTC-07/3 PASS\nTC-07/4 PASS\nTC-07/5 FAIL\nTC-08/1 FAIL\nTC-08/2 PASS\nTC-08/3 PASS\nTC-08/4 PASS\nTC-09/1 PASS\nTC-09/2 PASS\nTC-10/1 PASS\nTC-10/2 PASS\nTC-10/3 PASS\nTC-10/4 PASS\nTC-11/1 PASS\nTC-11/2 PASS\nTC-11/3 INCONCLUSIVE\nTC-11/4 INCONCLUSIVE\nTC-12/1 PASS\nTC-12/2 PASS\nTC-12/3 PASS\nTC-13/1 PASS\nTC-13/2 PASS\nTC-13/3 PASS\nTC-14/1 FAIL\nTC-14/2 PASS\nTC-14/3 FAIL\n",
+  "stderr": ""
+}

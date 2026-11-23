@@ -3,6 +3,7 @@ import { redirect } from "next/navigation";
 
 import { createSupabaseServerClient } from "@/lib/supabase/server";
 import type { ProfileRow } from "@/types/database";
+import { writeAuditLog } from "@/lib/audit";
 
 /**
  * Resolves the signed-in operator's profile row inside a single render pass.
@@ -30,13 +31,15 @@ export const getCurrentProfile = cache(async (): Promise<ProfileRow | null> => {
 /**
  * Server-side gate for administrator-only routes and actions (UC-02, UC-03).
  * Safe against direct POSTs to Server Actions — caller must hold an active
- * administrator profile or navigation lands on /dashboard. Used together
+ * administrator profile or navigation lands on /access-denied. Used together
  * with RLS, which stays the true enforcement boundary underneath.
  */
 export async function requireAdministrator(): Promise<ProfileRow> {
   const profile = await getCurrentProfile();
-  if (!profile || profile.status !== "active" || profile.role !== "administrator") {
-    redirect("/dashboard");
+  if (!profile || profile.status !== "active") redirect("/login");
+  if (profile.role !== "administrator") {
+    await writeAuditLog(profile.id, "ACCESS_DENIED administrator", "authorization", null);
+    redirect("/access-denied");
   }
   return profile;
 }
@@ -55,7 +58,8 @@ export async function requirePermission(permission: string): Promise<ProfileRow>
   const { can } = await import("@/lib/permissions/data");
   const allowed = await can(profile.role, permission);
   if (!allowed) {
-    redirect("/dashboard");
+    await writeAuditLog(profile.id, `ACCESS_DENIED ${permission}`, "authorization", null);
+    redirect("/access-denied");
   }
   return profile;
 }
