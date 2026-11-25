@@ -1,19 +1,38 @@
 "use server";
 
+import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 
-import { LOCKOUT_MAX_ATTEMPTS } from "@/lib/constants";
+import { LOCKOUT_DURATION_MINUTES, LOCKOUT_HINT_COOKIE } from "@/lib/constants";
 import { writeAuthenticationAudit } from "@/lib/audit";
 import { endSession, getSessionIdentity } from "@/lib/auth/activity";
 import { createSupabaseAdminClient } from "@/lib/supabase/admin";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
-import { formatLockoutUntil, LoginActionState, LoginFormSchema } from "@/lib/validation/auth";
+import { formatLockoutMessage, LoginActionState, LoginFormSchema } from "@/lib/validation/auth";
 
 function fallbackUnexpected(): LoginActionState {
   return {
     status: "rejected",
     message: "Something went wrong signing you in. Please try again.",
   };
+}
+
+async function setLockoutHintCookie(email: string, lockedUntilIso: string): Promise<void> {
+  const remainingSec = Math.ceil((Date.parse(lockedUntilIso) - Date.now()) / 1000);
+  if (!Number.isFinite(remainingSec) || remainingSec <= 0) return;
+
+  const cookieStore = await cookies();
+  cookieStore.set(LOCKOUT_HINT_COOKIE, email, {
+    httpOnly: true,
+    sameSite: "lax",
+    path: "/login",
+    maxAge: Math.min(remainingSec, LOCKOUT_DURATION_MINUTES * 60),
+  });
+}
+
+async function clearLockoutHintCookie(): Promise<void> {
+  const cookieStore = await cookies();
+  cookieStore.delete({ name: LOCKOUT_HINT_COOKIE, path: "/login" });
 }
 
 export async function signIn(
@@ -48,12 +67,18 @@ export async function signIn(
     p_email: email,
   });
   if (lockErr) return fallbackUnexpected();
-  if (lockedUntil) {
+  const existingLockMessage = lockedUntil
+    ? formatLockoutMessage(lockedUntil, { isNewLock: false })
+    : null;
+  if (lockedUntil && existingLockMessage) {
     await writeAuthenticationAudit("LOGIN_LOCKED", null, attemptedAccount?.id ?? null);
+    await setLockoutHintCookie(email, lockedUntil);
     return {
       status: "locked",
       values: { email },
-      message: `This account is temporarily locked after too many failed attempts. You can try again after ${formatLockoutUntil(lockedUntil)}.`,
+      message: existingLockMessage,
+      lockedUntil,
+      lockoutIsNew: false,
     };
   }
 
@@ -72,13 +97,19 @@ export async function signIn(
     await writeAuthenticationAudit(newLockUntil ? "LOGIN_LOCKED" : "LOGIN_FAILED", null, attemptedAccount?.id ?? null);
 
     if (newLockUntil) {
+      await setLockoutHintCookie(email, newLockUntil);
       return {
         status: "locked",
         values: { email },
-        message: `This account is now locked after ${LOCKOUT_MAX_ATTEMPTS} consecutive failed attempts. You can try again after ${formatLockoutUntil(newLockUntil)}.`,
+        message:
+          formatLockoutMessage(newLockUntil, { isNewLock: true }) ??
+          "Your account has been temporarily locked for security reasons. Please try again shortly.",
+        lockedUntil: newLockUntil,
+        lockoutIsNew: true,
       };
     }
 
+    await clearLockoutHintCookie();
     return {
       status: "rejected",
       values: { email },
@@ -89,6 +120,7 @@ export async function signIn(
   // 3. Success → reset the throttle counter and resolve the operator profile.
   const { error: resetErr } = await admin.rpc("reset_failed_logins", { p_email: email });
   if (resetErr) return fallbackUnexpected();
+  await clearLockoutHintCookie();
 
   const { data: userData } = await supabase.auth.getUser();
   const userId = userData.user?.id;

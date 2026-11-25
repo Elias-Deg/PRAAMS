@@ -1,9 +1,9 @@
 "use client";
 
-import { useActionState } from "react";
+import { useActionState, useEffect, useState } from "react";
 
 import { signIn } from "@/lib/actions/auth";
-import type { LoginActionState } from "@/lib/validation/auth";
+import { formatLockoutMessage, type LoginActionState } from "@/lib/validation/auth";
 
 const INITIAL_STATE: LoginActionState = { status: "idle" };
 
@@ -23,19 +23,52 @@ function FieldError({ id, message }: { id: string; message?: string }) {
   );
 }
 
-export function LoginForm(): React.ReactElement {
+export function LoginForm({
+  initialLockedUntil = null,
+  initialLockoutMessage = null,
+}: {
+  initialLockedUntil?: string | null;
+  initialLockoutMessage?: string | null;
+}): React.ReactElement {
   const [state, formAction, pending] = useActionState(signIn, INITIAL_STATE);
+  const [clientNowMs, setClientNowMs] = useState<number | null>(null);
 
-  const showAlert = state.status === "locked" || state.status === "rejected";
+  const activeLockedUntil =
+    state.status === "locked"
+      ? (state.lockedUntil ?? null)
+      : state.status === "idle"
+        ? initialLockedUntil
+        : null;
+  const activeIsNew = state.status === "locked" ? Boolean(state.lockoutIsNew) : false;
+
+  useEffect(() => {
+    if (!activeLockedUntil) return;
+    const syncId = setTimeout(() => setClientNowMs(Date.now()), 0);
+    const intervalId = setInterval(() => setClientNowMs(Date.now()), 15_000);
+    return () => {
+      clearTimeout(syncId);
+      clearInterval(intervalId);
+    };
+  }, [activeLockedUntil]);
+
+  let alertMessage: string | null = null;
+  if (state.status === "rejected") {
+    alertMessage = state.message ?? null;
+  } else if (activeLockedUntil) {
+    alertMessage =
+      clientNowMs !== null
+        ? formatLockoutMessage(activeLockedUntil, { isNewLock: activeIsNew, nowMs: clientNowMs })
+        : (state.status === "locked" ? state.message : initialLockoutMessage) ?? null;
+  }
 
   return (
     <form action={formAction} className="mt-8 space-y-6" noValidate>
-      {showAlert && (
+      {alertMessage && (
         <div
           role="alert"
           className="animate-pop-in rounded-2xl border-l-4 border-status-cancelled bg-status-cancelled/10 px-4 py-3 text-sm text-gray-800"
         >
-          {state.message}
+          {alertMessage}
         </div>
       )}
 

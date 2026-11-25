@@ -1,5 +1,9 @@
 import type { Metadata } from "next";
+import { cookies } from "next/headers";
 
+import { LOCKOUT_HINT_COOKIE } from "@/lib/constants";
+import { createSupabaseAdminClient } from "@/lib/supabase/admin";
+import { formatLockoutMessage } from "@/lib/validation/auth";
 import { LoginForm } from "./login-form";
 
 export const metadata: Metadata = {
@@ -25,6 +29,27 @@ export default async function LoginPage({
   const params = await searchParams;
   const reasonNotice =
     typeof params.reason === "string" ? REASON_NOTICES[params.reason] : undefined;
+
+  let initialLockedUntil: string | null = null;
+  let initialLockoutMessage: string | null = null;
+  const cookieStore = await cookies();
+  const lockHintEmail = cookieStore.get(LOCKOUT_HINT_COOKIE)?.value;
+  if (lockHintEmail) {
+    try {
+      const { data: lockedUntil } = await createSupabaseAdminClient().rpc("is_login_locked", {
+        p_email: lockHintEmail.toLowerCase(),
+      });
+      if (lockedUntil) {
+        const msg = formatLockoutMessage(lockedUntil, { isNewLock: false });
+        if (msg) {
+          initialLockedUntil = lockedUntil;
+          initialLockoutMessage = msg;
+        }
+      }
+    } catch {
+      // Fail quietly if lockout hint check is unavailable; signIn still enforces lockout.
+    }
+  }
 
   return (
     <main
@@ -107,7 +132,10 @@ export default async function LoginPage({
             </p>
           )}
 
-          <LoginForm />
+          <LoginForm
+            initialLockedUntil={initialLockedUntil}
+            initialLockoutMessage={initialLockoutMessage}
+          />
         </section>
       </div>
     </main>

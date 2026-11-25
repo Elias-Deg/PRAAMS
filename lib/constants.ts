@@ -17,6 +17,9 @@ export const INACTIVITY_TIMEOUT_MS = INACTIVITY_TIMEOUT_MINUTES * 60 * 1000;
 /** Cookie storing the epoch-ms timestamp of the user's last interaction. */
 export const LAST_ACTIVE_COOKIE = "praams_last_active";
 
+/** HttpOnly cookie scoped to /login to refresh remaining lockout time on reload. */
+export const LOCKOUT_HINT_COOKIE = "praams_lock_hint";
+
 /* ---------------------------------------------------------------------------
  * Clinic scheduling parameters (Phase 4 assumptions — flagged):
  *  - Working day 09:00–17:00 East Africa Time (fixed UTC+3, no DST in Ethiopia),
