@@ -77,6 +77,20 @@ export async function createStaff(
     };
   }
 
+  const { error: prepErr } = await admin.rpc("prepare_staff_provisioning", {
+    p_email: fields.email,
+    p_role: fields.role,
+    p_actor_id: actor.id,
+  });
+  if (prepErr) {
+    console.error("createStaff prepare_staff_provisioning failed:", prepErr.message);
+    return {
+      status: "failed",
+      values: rawValues,
+      message: "Could not create the account. Please try again.",
+    };
+  }
+
   const { data: created, error: createErr } = await admin.auth.admin.createUser({
     email: fields.email,
     password: fields.password,
@@ -86,10 +100,19 @@ export async function createStaff(
   });
 
   if (createErr || !created.user) {
+    await admin.rpc("clear_staff_provisioning", { p_email: fields.email });
+    const isDuplicateEmail =
+      createErr?.code === "email_exists" ||
+      /already.*registered|already.*exists/i.test(createErr?.message ?? "");
+    if (!isDuplicateEmail) {
+      console.error("createStaff auth.admin.createUser failed:", createErr?.code, createErr?.message);
+    }
     return {
       status: "failed",
       values: rawValues,
-      message: "Could not create the account. Please try again.",
+      message: isDuplicateEmail
+        ? "An account with this email already exists."
+        : "Could not create the account. Please try again.",
     };
   }
 
@@ -249,8 +272,7 @@ export async function toggleStaffStatus(formData: FormData): Promise<void> {
   revalidatePath("/admin/staff");
   revalidatePath(`/admin/staff/${id}`);
   redirect(
-    `/admin/staff?notice=${
-      changed ? (targetStatus === "inactive" ? "deactivated" : "reactivated") : "noop"
+    `/admin/staff?notice=${changed ? (targetStatus === "inactive" ? "deactivated" : "reactivated") : "noop"
     }`,
   );
 }
