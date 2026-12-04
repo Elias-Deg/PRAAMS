@@ -83,11 +83,18 @@ async function ensureStaffUser(staff: (typeof STAFF)[number]): Promise<StaffProf
     if (error) throw error;
   };
 
+  const { error: prepErr } = await admin.rpc("prepare_seed_staff_provisioning", {
+    p_email: staff.email,
+    p_role: staff.role,
+  });
+  if (prepErr) throw prepErr;
+
   const { data, error } = await admin.auth.admin.createUser({
     email: staff.email,
     password: staff.password,
     email_confirm: true,
     user_metadata: { full_name: staff.fullName, role: staff.role },
+    app_metadata: { praams_staff: true, staff_role: staff.role },
   });
 
   if (!error && data.user) {
@@ -96,22 +103,31 @@ async function ensureStaffUser(staff: (typeof STAFF)[number]): Promise<StaffProf
     return { id: data.user.id };
   }
 
+  await admin.rpc("clear_staff_provisioning", { p_email: staff.email });
   if (!error) throw new Error(`Unexpected empty user for ${staff.email}`);
 
-  // User already registered → resolve their id and refresh profile fields.
-  let foundId: string | undefined;
+  // User already registered → resolve their id and refresh profile + app_metadata.
+  let existingUser: { id: string; app_metadata?: Record<string, unknown> } | undefined;
   let page = 1;
-  while (!foundId) {
+  while (!existingUser) {
     const { data: listed, error: listErr } = await admin.auth.admin.listUsers({ page, perPage: 200 });
     if (listErr) throw listErr;
-    foundId = listed.users.find((u) => u.email === staff.email)?.id;
+    existingUser = listed.users.find((u) => u.email === staff.email);
     if (!listed.users.length || listed.users.length < 200) break;
     page += 1;
   }
-  if (!foundId) throw new Error(`Could not resolve existing auth user ${staff.email}`);
-  await upsertProfile(foundId);
+  if (!existingUser) throw new Error(`Could not resolve existing auth user ${staff.email}: ${error.message}`);
+  const { error: metaErr } = await admin.auth.admin.updateUserById(existingUser.id, {
+    app_metadata: {
+      ...(existingUser.app_metadata ?? {}),
+      praams_staff: true,
+      staff_role: staff.role,
+    },
+  });
+  if (metaErr) throw metaErr;
+  await upsertProfile(existingUser.id);
   console.log(`[staff]    exists  ${staff.email} (${staff.role})`);
-  return { id: foundId };
+  return { id: existingUser.id };
 }
 
 async function ensurePatient(input: {
